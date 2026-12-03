@@ -1,0 +1,748 @@
+{
+  "title": "Ízületek",
+  "source": "Hatha-jóga anatómiai jegyzet és Tsy anatómia tananyag · ízületek",
+  "regions": [
+    {
+      "id": "joint-spine",
+      "slug": "fej-es-gerinc",
+      "title": "Fej és gerinc kapcsolatai",
+      "intro": [
+        {
+          "type": "text",
+          "text": "A gerinc mozgásait a csigolyák közötti kisízületek, a porckorongok és a szalagok együtt teszik lehetővé. A nyaki szakasz különösen mozgékony."
+        }
+      ],
+      "cards": [
+        {
+          "name": "Koponyavarratok",
+          "category": "Folyamatos csontösszeköttetés",
+          "imageLabel": "Koponya",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Folyamatos, rostos és felnőttkorban gyakorlatilag mozdulatlan összeköttetés."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az agykoponya csontjai, például a fal- és nyakszirtcsont."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Érdemi akaratlagos mozgás nincs; a varratok stabil koponyatetőt alkotnak."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Nincs közvetlen mozgatóizom. A fej és az állkapocs mozgását külön ízületek és izmok végzik."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/901_Skull_Sutures.jpg/960px-901_Skull_Sutures.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Koponyavarratok – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:901_Skull_Sutures.jpg",
+            "creator": "OpenStax College",
+            "license": "CC BY 3.0",
+            "credit": "Anatomy & Physiology, Connexions Web site.  http://cnx.org/content/col11496/1.6/ , Jun 19, 2013.",
+            "file": "File:901 Skull Sutures.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Atlanto-occipitalis ízület",
+          "category": "Felső nyaki ízület",
+          "imageLabel": "Koponya és atlas",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Páros tojásízület; funkcionálisan főként a fej előre- és hátrabillentését engedi."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A nyakszirtcsont két bütyke és az atlas (C1)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Kisfokú hajlítás és feszítés, valamint oldalra billentés."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Fejbiccentő izom (sternocleidomastoideus), hosszú fej- és nyakizmok; hátul a tarkó alatti izmok segítik a feszítést."
+            }
+          ],
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Atlanto-occipital_joint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Atlanto-occipitalis ízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Atlanto-occipital_joint.jpg",
+            "creator": "The original uploader was  Harrygouvas  at  Greek Wikipedia .",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work  ( Original text:   Δρ. Χαράλαμπος Γκούβας   )",
+            "file": "File:Atlanto-occipital joint.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Atlanto-axialis ízület",
+          "category": "Felső nyaki ízület",
+          "imageLabel": "Atlas és axis",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Összetett, kerékízület jellegű forgó kapcsolat, erős szalagos rögzítéssel."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az atlas (C1) és az axis (C2) fognyúlványa."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "A fej és az atlas forgása az axis fognyúlványa körül, például a fej oldalra fordítása."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "A fejbiccentő izom egyoldali működése az arcot ellenkező irányba fordítja; a tarkó alatti izmok finomítják és stabilizálják a mozgást."
+            }
+          ],
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Atlanto-dental_joint.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Atlanto-axialis ízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Atlanto-dental_joint.jpg",
+            "creator": "Stillwaterising , derivative by  Mikael Häggström",
+            "license": "CC0",
+            "credit": "File:Cervical Xray Lateral View.jpg",
+            "file": "File:Atlanto-dental joint.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Csigolyák közötti kapcsolatok",
+          "category": "Gerincízületek",
+          "imageLabel": "Gerinc",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "A csigolyatestek között porcos összeköttetés porckoronggal; a kisízületi nyúlványok között páros, feszes síkízület."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Szomszédos csigolyatestek és ízületi nyúlványok; a háti szakaszon a bordák is kapcsolódnak."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "A gerinc előre- és hátrahajlítása, oldalra hajlítása és tengelyirányú forgása; a mozgás szakaszonként eltérő."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Gerincfeszítő izmok, mély hátizmok, hasizmok és ferde hasizmok. A törzs hajlítását főként az egyenes és ferde hasizmok segítik."
+            }
+          ],
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/54/Gray_111_-_Vertebral_column-coloured.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Csigolyák közötti kapcsolatok – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_111_-_Vertebral_column-coloured.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Vertebral column image.  - From:   Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below)  - Altered by  User:Uwe Gille",
+            "file": "File:Gray 111 - Vertebral column-coloured.png",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Keresztcsont-csípőcsonti ízület (SI)",
+          "category": "Medenceízület",
+          "imageLabel": "SI ízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Feszes, kis mozgástartományú ízület, erős szalagokkal."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A keresztcsont és a két medencecsont csípőcsonti része."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Kisfokú nutáció és kontranutáció: a keresztcsont előre- vagy hátrabillenése."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "A mozgás csekély; a farizmok, a törzsizmok és a medence körüli izmok főként a medence terhelés alatti stabilizálásában vesznek részt."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sacroiliac-joint.svg/960px-Sacroiliac-joint.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Keresztcsont-csípőcsonti ízület (SI) – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Sacroiliac-joint.svg",
+            "creator": "InjuryMap",
+            "license": "CC BY-SA 4.0",
+            "credit": "InjuryMap - Free Human Anatomy Images and Pictures .",
+            "file": "File:Sacroiliac-joint.svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Szeméremcsonti összeköttetés (symphysis pubica)",
+          "category": "Medenceízület",
+          "imageLabel": "Szeméremcsonti összeköttetés",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Másodlagos porcos összeköttetés, rostporcos discus-szal."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A két medencecsont szeméremcsonti ága."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Kisfokú rugalmasság és tágulás; a medencegyűrű terheléséhez alkalmazkodik."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Nincs önálló mozgatóizom; a medencefenék, a hasfal és a csípő körüli izmok a medence stabilitásához járulnak hozzá."
+            }
+          ],
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/78/Symphysis_Pubis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "alt": "Szeméremcsonti összeköttetés (symphysis pubica) – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Symphysis_Pubis.png",
+            "creator": "w:User:PM Poon",
+            "license": "CC BY-SA 3.0",
+            "credit": "w:Image:Symphysis Pubis.png",
+            "file": "File:Symphysis Pubis.png",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "joint-upper-limb",
+      "slug": "vall-kar-kez",
+      "title": "Váll, kar és kéz ízületei",
+      "intro": [
+        {
+          "type": "text",
+          "text": "A váll nagy mozgásterjedelmet ad, míg a könyök, az alkar és a csukló különböző tengelyek mentén irányítják a kéz helyzetét."
+        }
+      ],
+      "cards": [
+        {
+          "name": "Szegy-kulcscsonti ízület",
+          "category": "Vállöv",
+          "imageLabel": "Kulcscsont és szegycsont",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Nyeregízület, rostporcos discus közbeiktatásával."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A kulcscsont szegycsont felőli vége és a szegycsont markolata."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "A kulcscsont emelése és süllyesztése, előre- és hátracsúszása, valamint tengely körüli forgása."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "A trapézizom, a kulcscsonti nagy mellizom, a szegy-kulcscsonti izom és a vállövet mozgató izmok."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Sternoclavicular_joint._Anterior_view_%28Testut%29.jpg/960px-Sternoclavicular_joint._Anterior_view_%28Testut%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Szegy-kulcscsonti ízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Sternoclavicular_joint._Anterior_view_%28Testut%29.jpg",
+            "creator": "Testut, L. (Léo)",
+            "license": "Public domain",
+            "credit": "https://archive.org/stream/traitdanatomie1895test01#page/442/mode/2up",
+            "file": "File:Sternoclavicular joint. Anterior view (Testut).jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Vállízület (glenohumeralis)",
+          "category": "Vállízület",
+          "imageLabel": "Vállízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Gömbízület; soktengelyű, szabad, de a sekély vápa miatt kevésbé csontos stabilitású."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A felkarcsont feje és a lapocka ízületi árka; a vápát a porcajak mélyíti."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Előreemelés és hátranyújtás, távolítás és közelítés, befelé és kifelé forgatás, valamint körzés."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Deltaizom, tövis feletti izom, nagy mellizom, széles hátizom és nagy görgetegizom. A rotátorköpeny (tövis feletti, tövis alatti, kis görgeteg és lapocka alatti izmok) stabilizál."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Blausen_0797_ShoulderJoint.png/960px-Blausen_0797_ShoulderJoint.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Vállízület (glenohumeralis) – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Blausen_0797_ShoulderJoint.png",
+            "creator": "BruceBlaus . When using this image in external sources it can be cited as:\n \n   Blausen.com staff (2014). \" Medical gallery of Blausen Medical 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.010 .    ISSN     2002-4436 .",
+            "license": "CC BY 3.0",
+            "credit": "Own work",
+            "file": "File:Blausen 0797 ShoulderJoint.png",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Könyökízület",
+          "category": "Könyök",
+          "imageLabel": "Könyökízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Összetett ízületi rendszer: a fő hajlító-nyújtó kapcsolatok csuklóízületként működnek."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A felkarcsont, a singcsont és az orsócsont."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Hajlítás és nyújtás; az alkar forgása a radioulnaris kapcsolatokkal együtt történik."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Hajlítás: bicepsz, karizom és kar-orsócsonti izom. Nyújtás: tricepsz és könyökizom."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Elbow_Joint.png/960px-Elbow_Joint.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Könyökízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Elbow_Joint.png",
+            "creator": "Maen K. Househ",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work",
+            "file": "File:Elbow Joint.png",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Felső orsócsont-singcsonti ízület",
+          "category": "Alkar",
+          "imageLabel": "Alkar forgóízülete",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Kerékízület, az alkar forgóízületi rendszerének része."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az orsócsont feje és a singcsont radiális bevágása."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Pronatio és supinatio: a tenyér lefelé vagy felfelé fordítása."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Pronator kerek és négyszögű izom; supinator izom és a bicepsz."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Radius_and_Ulna_-_Forearm_Bones.jpg/960px-Radius_and_Ulna_-_Forearm_Bones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Felső orsócsont-singcsonti ízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Radius_and_Ulna_-_Forearm_Bones.jpg",
+            "creator": "DrJanaOfficial",
+            "license": "CC BY-SA 4.0",
+            "credit": "Own work",
+            "file": "File:Radius and Ulna - Forearm Bones.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Alsó orsócsont-singcsonti ízület",
+          "category": "Alkar",
+          "imageLabel": "Alkar forgóízülete",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Forgóízületi kapcsolat rostos ízületi lemezzel."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az orsócsont és a singcsont distalis vége."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Pronatio és supinatio során az orsócsont a singcsont körül fordul."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Pronator kerek és négyszögű izom; supinator izom és a bicepsz."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Radius_and_Ulna_-_Forearm_Bones.jpg/960px-Radius_and_Ulna_-_Forearm_Bones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Alsó orsócsont-singcsonti ízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Radius_and_Ulna_-_Forearm_Bones.jpg",
+            "creator": "DrJanaOfficial",
+            "license": "CC BY-SA 4.0",
+            "credit": "Own work",
+            "file": "File:Radius and Ulna - Forearm Bones.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Csuklóízület",
+          "category": "Csukló",
+          "imageLabel": "Csuklóízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Kéttengelyű tojásízület."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az orsócsont distalis vége és a kéztőcsontok proximális sora; a singcsontot ízületi discus választja el a kéztőtől."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Tenyérhajlítás és kézháti hajlítás, orsócsonti és singcsonti eltérés; ezek kombinációja a csuklókörzés."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Az alkar tenyéri hajlítóizmai és kézháti feszítőizmai; a csukló stabilizálásában mindkét csoport együtt is működhet."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/RightHumanAnteriorDistalRadiusUlnaCarpals.jpg/960px-RightHumanAnteriorDistalRadiusUlnaCarpals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Csuklóízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:RightHumanAnteriorDistalRadiusUlnaCarpals.jpg",
+            "creator": "Brian C. Goss",
+            "license": "Public domain",
+            "credit": "Own work",
+            "file": "File:RightHumanAnteriorDistalRadiusUlnaCarpals.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Hüvelykujj nyeregízülete",
+          "category": "Kéz",
+          "imageLabel": "Hüvelykujj töve",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Nyeregízület, amely a hüvelykujj széles mozgását teszi lehetővé."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A kéztőcsontok közül a trapézcsont és az első kézközépcsont."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Hajlítás, nyújtás, távolítás, közelítés és oppozíció; ezek kombinációjából körzés."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "A hüvelykujj saját kisizmai, valamint az alkar hüvelykujjat mozgató hajlító- és feszítőizmai."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Articulated_right_hand%2C_anterior_aspect_showing_the_four_carpal_bones_and_five_metacarpals.jpg/960px-Articulated_right_hand%2C_anterior_aspect_showing_the_four_carpal_bones_and_five_metacarpals.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Hüvelykujj nyeregízülete – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Articulated_right_hand%2C_anterior_aspect_showing_the_four_carpal_bones_and_five_metacarpals.jpg",
+            "creator": "Wasiul Bahar",
+            "license": "CC BY-SA 4.0",
+            "credit": "Own work",
+            "file": "File:Articulated right hand, anterior aspect showing the four carpal bones and five metacarpals.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Ujjízületek",
+          "category": "Kéz",
+          "imageLabel": "Ujjízületek",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Az ujjpercek közötti ízületek csuklóízületek; a kézközép és az ujjpercek közötti ízületek tojásízületek."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A kézközépcsontok és az ujjperccsontok."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Főként hajlítás és nyújtás; a kézközép-ujjperc ízületekben távolítás és közelítés is lehetséges."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Az alkar hosszú ujjhajlítói és ujjfeszítői, valamint a kéz kisizmai."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Metacarpophalangeal_joint_illustration.svg/960px-Metacarpophalangeal_joint_illustration.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Ujjízületek – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Metacarpophalangeal_joint_illustration.svg",
+            "creator": "Fama Clamosa",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work",
+            "file": "File:Metacarpophalangeal joint illustration.svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "joint-lower-limb",
+      "slug": "csipo-terd-boka-lab",
+      "title": "Csípő, térd és boka ízületei",
+      "intro": [
+        {
+          "type": "text",
+          "text": "Az alsó végtag ízületei a testsúly hordozását, a járást és az egyensúlyozást segítik. A mozgást a csontok, ízületi felszínek és izmok együtt határozzák meg."
+        }
+      ],
+      "cards": [
+        {
+          "name": "Csípőízület",
+          "category": "Csípő",
+          "imageLabel": "Csípőízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Egyszerű, soktengelyű gömbízület; mély vápája és erős szalagjai viszonylag stabil kapcsolatot adnak."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A combcsont feje és a medencecsont ízületi vápája; a vápát rostos porcajak mélyíti."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Hajlítás és nyújtás, távolítás és közelítés, befelé és kifelé forgatás, valamint körzés."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Hajlítás: csípőhorpasz, csípőizom és egyenes combizom. Nyújtás: nagy farizom és combhajlítók. Távolítás: középső és kis farizom; közelítés: combközelítők."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Ball_and_Socket_Joint_%28Hip_joint%29.svg/960px-Ball_and_Socket_Joint_%28Hip_joint%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Csípőízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Ball_and_Socket_Joint_%28Hip_joint%29.svg",
+            "creator": "Kcotton15",
+            "license": "CC BY-SA 4.0",
+            "credit": "Own work",
+            "file": "File:Ball and Socket Joint (Hip joint).svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Térdízület",
+          "category": "Térd",
+          "imageLabel": "Térdízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Összetett, módosult csuklóízület; hajlított helyzetben kisfokú forgást is enged."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A combcsont és a sípcsont; elöl a térdkalács a térdfeszítő ínrendszer része."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Hajlítás és nyújtás; hajlított helyzetben korlátozott forgás. A meniscusok segítik az illeszkedést és a terheléselosztást."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Nyújtás: négyfejű combizom. Hajlítás: combhajlítók, szabóizom és karcsúizom; a lábszár izmai a térd stabilizálásában is részt vesznek."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/202108_Anterior_view_of_knee_joint.svg/960px-202108_Anterior_view_of_knee_joint.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Térdízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:202108_Anterior_view_of_knee_joint.svg",
+            "creator": "DataBase Center for Life Science (DBCLS)",
+            "license": "CC BY 4.0",
+            "credit": "https://doi.org/10.7875/togopic.2021.103",
+            "file": "File:202108 Anterior view of knee joint.svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Felső bokaízület",
+          "category": "Boka",
+          "imageLabel": "Felső bokaízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Egytengelyű csuklóízület."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A sípcsont és a szárkapocscsont villája közrefogja az ugrócsontot."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "Dorsalflexio (lábfej emelése) és plantarflexio (lábujjhegyre mutatás)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Dorsalflexio: elülső lábszári izmok, köztük az elülső sípcsonti izom. Plantarflexio: gastrocnemius és soleus."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ankle.svg/960px-Ankle.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Felső bokaízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Ankle.svg",
+            "creator": "An svg version of  image:Ankle.PNG  by ( Jak ).",
+            "license": "Public domain",
+            "credit": "http://www.pueblo.gsa.gov/cic_text/health/sports/ankle.gif",
+            "file": "File:Ankle.svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Alsó bokaízület",
+          "category": "Boka és láb",
+          "imageLabel": "Alsó bokaízület",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "Összetett, főként sík és forgó jellegű kapcsolat a lábtőcsontok között."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "Az ugrócsont és a sarokcsont; a mozgáshoz a további lábtőízületek is hozzájárulnak."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "A talp befelé és kifelé billentése (inversio és eversio), a pronatio és supinatio összetett mozgásainak részeként."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Befelé billentésben a tibialis anterior és posterior; kifelé billentésben a hosszú és rövid szárkapcsi izmok vesznek részt."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Subtalar_Joint.svg/960px-Subtalar_Joint.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Alsó bokaízület – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Subtalar_Joint.svg",
+            "creator": "Wikimedia Commons contributor",
+            "license": "CC BY-SA 3.0",
+            "credit": "",
+            "file": "File:Subtalar Joint.svg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        },
+        {
+          "name": "Lábujjízületek",
+          "category": "Láb",
+          "imageLabel": "Lábujjízületek",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Ízület típusa",
+              "value": "A lábközép és lábujjak közötti ízületek, valamint az ujjpercek közötti csuklóízületek."
+            },
+            {
+              "type": "fact",
+              "label": "Kapcsolódó csontok",
+              "value": "A lábközépcsontok és a lábujjperccsontok."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgások",
+              "value": "A lábujjak hajlítása és nyújtása; a nagylábujj mozgása különösen fontos az elrugaszkodásban."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgásban részt vevő izmok",
+              "value": "Hosszú és rövid lábujjhajlítók, lábujjfeszítők és a talp kisizmai."
+            }
+          ],
+          "image": {
+            "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Joints_of_the_Ankle_and_Foot.ro.jpg/960px-Joints_of_the_Ankle_and_Foot.ro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "alt": "Lábujjízületek – anatómiai ábra",
+            "source": "https://commons.wikimedia.org/wiki/File:Joints_of_the_Ankle_and_Foot.ro.jpg",
+            "creator": "Danvasilis",
+            "license": "CC BY-SA 4.0",
+            "credit": "Own work",
+            "file": "File:Joints of the Ankle and Foot.ro.jpg",
+            "fallback": "assets/skeleton-front.webp"
+          }
+        }
+      ]
+    }
+  ]
+}

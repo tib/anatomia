@@ -1,0 +1,2780 @@
+{
+  "title": "Izomzat",
+  "source": "~/izmok.md",
+  "regions": [
+    {
+      "id": "s1",
+      "slug": "fej es nyak izomzata",
+      "title": "Fej es nyak izomzata",
+      "intro": [
+        {
+          "type": "subnote",
+          "text": "1. Felületes extenzor izomzat"
+        },
+        {
+          "type": "text",
+          "text": "Ezek az izmok együttműködve a fej és a nyak hátrahajlítását (extenzióját), egyoldali működéskor pedig azok oldalra hajlítását és forgatását hozzák létre, miközben a flexorokkal közösen stabilizálják a fejet."
+        }
+      ],
+      "muscles": [
+        {
+          "name": "Fejbiccentő izom (m. sternocleidomastoideus) – tónusos",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "assets/muscles/sternocleidomastoideus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Fejbiccentő izom (m. sternocleidomastoideus) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Musculi_coli_sternocleidomastoideus.svg",
+            "creator": "Olek Remesz (wiki-pl:  Orem , commons:  Orem )",
+            "license": "CC BY-SA 2.5",
+            "credit": "Own work, based on  this picture  from  Gray's Anatomy .",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szegycsont markolata (manubrium sterni) és a kulcscsont szegycsonthoz közeli (mediális) harmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A halántékcsont csecsnyúlványa (processus mastoideus) és a nyakszirtcsont felső tarkóvonala."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Egyoldali működéskor azonos oldalra hajlítja és ellenkező oldalra fordítja a fejet, kétoldali működéskor pedig előrehajtja (flexió) a nyakat és hátraszegi a fejet."
+            }
+          ]
+        },
+        {
+          "name": "Lépcsőizmok (mm. scaleni – anterior, medius, posterior) – tónusosak",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "assets/muscles/scaleni-muscle-anatomy.webp",
+            "alt": "OpenStax anatómiai ábra – Lépcsőizmok (mm. scaleni – anterior, medius, posterior) – tónusosak",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-3-axial-muscles-of-the-head-neck-and-back",
+            "creator": "OpenStax",
+            "license": "CC BY 4.0",
+            "credit": "OpenStax Anatomy & Physiology 2e",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A nyakcsigolyák harántnyúlványai (C2–C7)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az első és a második borda felső felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Rögzített bordák mellett azonos oldalra hajlítják és enyhén elfordítják a nyakat (kétoldali működéskor előrehajlítják), rögzített nyaknál pedig emelik az első két bordát belégzéskor."
+            },
+            {
+              "type": "subnote",
+              "text": "3. Egyéb (mély) flexorok és nyelvcsonti izmok"
+            }
+          ]
+        },
+        {
+          "name": "Hosszú nyakizom (m. longus colli) – fázisos:",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "assets/muscles/longus-colli-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú nyakizom (m. longus colli) – fázisos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_longus_colli.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "A nyaki és felső háti csigolyák testén és harántnyúlványain ered, és a felsőbb nyakcsigolyák testén, illetve az atlasz elülső ívén tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Előrehajtja és stabilizálja a nyaki gerincet, valamint enyhén azonos oldalra hajlítja és fordítja azt."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú fejizom (m. longus capitis) – fázisos:",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "assets/muscles/longus-capitis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú fejizom (m. longus capitis) – fázisos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_longus_capitis.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "A 3–6. nyakcsigolya harántnyúlványain ered, és a nyakszirtcsont alapi részén tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Előrehajtja a fejet és a felső nyaki szakaszt."
+            }
+          ]
+        },
+        {
+          "name": "Elülső és oldalsó egyenes fejizom (m. rectus capitis anterior et lateralis) – fázisosak:",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/88/Gray_%E2%80%94_musculus_rectus_capitis_anterior.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Elülső és oldalsó egyenes fejizom (m. rectus capitis anterior et lateralis) – fázisosak:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_rectus_capitis_anterior.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "Az első nyakcsigolya (atlasz) oldalsó tömegéről és harántnyúlványáról erednek, és a nyakszirtcsonton tapadnak."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Előre- és oldalra biccentik a fejet a felső fejízületben, miközben stabilizálják a koponya és az első csigolya kapcsolatát."
+            }
+          ]
+        },
+        {
+          "name": "Nyelvcsonti izmok (mm. suprahyoidei et infrahyoidei) – vegyes (főként fázisos / stabilizáló):",
+          "category": "I. Nyaki flexorok (Hajlítók)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/58/Suprahyoid_muscles.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Nyelvcsonti izmok (mm. suprahyoidei et infrahyoidei) – vegyes (főként fázisos / stabilizáló):",
+            "source": "https://commons.wikimedia.org/wiki/File:Suprahyoid_muscles.png",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray386.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "A koponyaalap, az állkapocs, illetve a szegycsont és a lapocka között feszülnek ki, középen a nyelvcsonton tapadva."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Segítő (szinergista) izomként részt vesznek a nyak előrehajlításában, valamint mozgatják és rögzítik a nyelvcsontot nyelés és beszéd közben."
+            }
+          ]
+        },
+        {
+          "name": "A fej szíjizma (m. splenius capitis) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/splenius-capitis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – A fej szíjizma (m. splenius capitis) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Musculus_splenius_capitis_marked.png",
+            "creator": "modified by Uwe Gille",
+            "license": "Public domain",
+            "credit": "Gray Image:Gray409.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A tarkószalag (ligamentum nuchae) alsó része, valamint a 7. nyaki és az 1–3. háti csigolya tövisnyúlványa."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A halántékcsont csecsnyúlványa és a nyakszirtcsont tarkóvonala."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor hátrahajtja a fejet, egyoldali működéskor pedig azonos oldalra hajlítja és fordítja azt."
+            }
+          ]
+        },
+        {
+          "name": "A nyak szíjizma (m. splenius cervicis / colli) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Musculus_splenius_capitis_et_cervicis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – A nyak szíjizma (m. splenius cervicis / colli) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Musculus_splenius_capitis_et_cervicis.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 409",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 3–6. háti csigolya tövisnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az 1–3. nyakcsigolya harántnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor hátrahajtja a nyakat, egyoldali működéskor pedig azonos oldalra hajlítja és forgatja a nyaki gerincet."
+            }
+          ]
+        },
+        {
+          "name": "Lapockaemelő izom (m. levator scapulae) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/levator-scapulae-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Lapockaemelő izom (m. levator scapulae) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Levator_scapulae_muscle_-animation_1.gif",
+            "creator": "Polygon data is generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data is from BodyParts3D",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az 1–4. nyakcsigolya harántnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka felső szöglete (angulus superior scapulae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Rögzített nyak mellett emeli és befelé forgatja a lapockát, rögzített lapocka mellett pedig azonos oldalra hajlítja és hátrafeszíti a nyakat."
+            }
+          ]
+        },
+        {
+          "name": "Csuklyásizom felső része (m. trapezius – pars descendens) – tónusos (megjegyzés: a középső és alsó része fázisos):",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/trapezius-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Csuklyásizom felső része (m. trapezius – pars descendens) – tónusos (megjegyzés: a középső és alsó része fázisos):",
+            "source": "https://commons.wikimedia.org/wiki/File:Trapezius_Gray409.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray409.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A nyakszirtcsont külső dudora, a tarkószalag és a 7. nyakcsigolya tövisnyúlványa."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A kulcscsont vállcsúcsi (laterális) harmada."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Emeli a vállövet, rögzített váll mellett pedig hátrahajtja, azonos oldalra biccenti és ellenkező oldalra fordítja a fejet."
+            },
+            {
+              "type": "subnote",
+              "text": "2. Tarkó alatti (Suboccipitális) mély izomzat – mindegyik tónusos"
+            }
+          ]
+        },
+        {
+          "name": "Nagy hátsó egyenes fejizom (m. rectus capitis posterior major) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/rectus-capitis-posterior-major-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Nagy hátsó egyenes fejizom (m. rectus capitis posterior major) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_rectus_capitis_posterior_major.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "A 2. nyakcsigolya (axis) tövisnyúlványáról ered, és a nyakszirtcsont alsó tarkóvonalán tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrahajtja és azonos oldalra forgatja a fejet."
+            }
+          ]
+        },
+        {
+          "name": "Kis hátsó egyenes fejizom (m. rectus capitis posterior minor) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/rectus-capitis-posterior-minor-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Kis hátsó egyenes fejizom (m. rectus capitis posterior minor) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_rectus_capitis_posterior_minor.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "Az 1. nyakcsigolya (atlasz) hátsó gumójáról ered, és a nyakszirtcsont alsó tarkóvonalán tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrabillenti (extenzió) a fejet az első nyakcsigolyán."
+            }
+          ]
+        },
+        {
+          "name": "Alsó ferde fejizom (m. obliquus capitis inferior) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/obliquus-capitis-inferior-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Alsó ferde fejizom (m. obliquus capitis inferior) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_obliquus_capitis_inferior.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "A 2. nyakcsigolya (axis) tövisnyúlványáról ered, és az 1. nyakcsigolya (atlasz) harántnyúlványán tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Azonos oldalra forgatja az első nyakcsigolyát és vele együtt a fejet."
+            }
+          ]
+        },
+        {
+          "name": "Felső ferde fejizom (m. obliquus capitis superior) – tónusos:",
+          "category": "II. Nyaki extenzorok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/obliquus-capitis-superior-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Felső ferde fejizom (m. obliquus capitis superior) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_obliquus_capitis_superior.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 378",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Fej es nyak izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés / Tapadás",
+              "value": "Az 1. nyakcsigolya (atlasz) harántnyúlványáról ered, és a nyakszirtcsonton tapad."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrahajtja és enyhén azonos oldalra biccenti a fejet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "slug": "a hát izomzata",
+      "title": "A hát izomzata",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Tövisizom (m. spinalis thoracis) – tónusos",
+          "category": "I. Mély hátizmok (A gerincfeszítő rendszer – m. erector spinae részei)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Spinalis.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Tövisizom (m. spinalis thoracis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Spinalis.png",
+            "creator": "Uwe Gille",
+            "license": "Public domain",
+            "credit": "modified from Image:Gray389.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A hát izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az alsó háti és a felső ágyéki csigolyák tövisnyúlványai (Th11–L2)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felső és középső háti csigolyák tövisnyúlványai (Th2–Th8)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor hátrahajtja (extenzió), egyoldali működéskor pedig azonos oldalra hajlítja a háti gerincszakaszt."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú hátizom (m. longissimus thoracis) – tónusos",
+          "category": "I. Mély hátizmok (A gerincfeszítő rendszer – m. erector spinae részei)",
+          "image": {
+            "src": "assets/muscles/longissimus-thoracis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú hátizom (m. longissimus thoracis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Longissimus.png",
+            "creator": "modified by Uwe Gille",
+            "license": "Public domain",
+            "credit": "Gray Image:Gray389.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A hát izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A keresztcsont hátsó felszíne, az ágyéki csigolyák tövisnyúlványai és az alsó háti csigolyák harántnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A háti csigolyák harántnyúlványai és az alsó 9–10 borda."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor egyenesen tartja és hátrahajtja a gerincet, egyoldali működéskor pedig azonos oldalra hajlítja a törzset."
+            }
+          ]
+        },
+        {
+          "name": "Csípőbordai izom (m. iliocostalis – lumborum, thoracis, cervicis) – tónusos",
+          "category": "I. Mély hátizmok (A gerincfeszítő rendszer – m. erector spinae részei)",
+          "image": {
+            "src": "assets/muscles/iliocostalis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Csípőbordai izom (m. iliocostalis – lumborum, thoracis, cervicis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray389.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 389",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A hát izomzata",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A keresztcsont, a csípőtaréj hátsó része, valamint a bordák szögletei (angulus costae)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A bordák szögletei (felfelé haladva), illetve a nyaki szakaszon a 4–6. nyakcsigolya harántnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor hátrahajtja a gerincet, egyoldali működéskor pedig azonos oldalra hajlítja (laterálflexió) és enyhén elfordítja a törzset és a nyakat."
+            }
+          ]
+        },
+        {
+          "name": "Hátulsó alsó fűrészizom (m. serratus posterior inferior) – fázisos / légzési segédizom",
+          "category": "II. Középső és felületes hátizmok",
+          "image": {
+            "src": "assets/muscles/serratus-posterior-inferior-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hátulsó alsó fűrészizom (m. serratus posterior inferior) – fázisos / légzési segédizom",
+            "source": "https://commons.wikimedia.org/wiki/File:Serratus_posterior_inferior_muscle_animation.gif",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A hát izomzata",
+          "details": [
+            {
+              "type": "note",
+              "text": "A középső réteg egyetlen izma, amely a mély és a felületes hátizmok között helyezkedik el."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az utolsó két háti és az első két ágyéki csigolya tövisnyúlványa (Th11–L2)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az alsó négy borda (9–12. borda) alsó éle."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefelé húzza az alsó bordákat, amivel segíti az erőltetett kilégzést, valamint stabilizálja a bordakosarat a rekeszizom munkájához."
+            }
+          ]
+        },
+        {
+          "name": "Széles hátizom (m. latissimus dorsi) – tónusos",
+          "category": "II. Középső és felületes hátizmok",
+          "image": {
+            "src": "assets/muscles/latissimus-dorsi-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Széles hátizom (m. latissimus dorsi) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:202304_Latissimus_dorsi_muscle.svg",
+            "creator": "DataBase Center for Life Science (DBCLS)",
+            "license": "CC BY 4.0",
+            "credit": "https://doi.org/10.7875/togopic.2023.084",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A hát izomzata",
+          "details": [
+            {
+              "type": "note",
+              "text": "A hát felszínes rétegét alkotó nagy kiterjedésű izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az alsó hat háti csigolya (Th7–Th12), az összes ágyéki csigolya és a keresztcsont tövisnyúlványai, a csípőtaréj, valamint az alsó 3–4 borda."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A karcsont kis gumójának taraja (crista tuberculi minoris humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrahúzza (retroverzió), a törzshöz közelíti (addukció) és befelé forgatja a felkart, rögzített kar mellett pedig emeli a törzset (például húzódzkodáskor)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "slug": "hasfal szerkezete",
+      "title": "Hasfal szerkezete",
+      "intro": [
+        {
+          "type": "text",
+          "text": "A négy hasizom három rétegben, egymást keresztező rostlefutással alkotja a hasfalat, és együttes működésükkel (a rekeszizommal együtt) létrehozzák a törzset stabilizáló és a zsigeri működéseket segítő hasprést."
+        }
+      ],
+      "muscles": [
+        {
+          "name": "Egyenes hasizom (m. rectus abdominis) – fázisos",
+          "category": "I. Elülső és oldalsó hasizmok",
+          "image": {
+            "src": "assets/muscles/rectus-abdominis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Egyenes hasizom (m. rectus abdominis) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Rectus_abdominis.png",
+            "creator": "",
+            "license": "CC BY-SA 3.0",
+            "credit": "",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Hasfal szerkezete",
+          "details": [
+            {
+              "type": "note",
+              "text": "A középvonal mellett, a fehér vonal – linea alba – két oldalán függőlegesen futó páros izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az 5–7. borda porcos része és a szegycsont kardnyúlványa (processus xiphoideus)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A szeméremcsont felső ága és a szeméremízület (symphysis pubica)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor előrehajlítja (flexió) a törzset, lefelé húzza a bordakosarat és hátrabilenti a medencét."
+            }
+          ]
+        },
+        {
+          "name": "Külső ferde hasizom (m. obliquus externus abdominis) – fázisos",
+          "category": "I. Elülső és oldalsó hasizmok",
+          "image": {
+            "src": "assets/muscles/obliquus-externus-abdominis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Külső ferde hasizom (m. obliquus externus abdominis) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray1097.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 1097",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Hasfal szerkezete",
+          "details": [
+            {
+              "type": "note",
+              "text": "A legfelületesebb oldalsó hasizom, amelynek rostjai hátulról előre és lefelé – \"zsebre dugott kéz\" irányban – futnak."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az alsó nyolc borda (5–12. borda) külső felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A csípőtaréj elülső része, a lágyékszalag, a szeméremízület és a fehér vonal (linea alba)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor előrehajlítja a törzset, egyoldali működéskor pedig azonos oldalra hajlítja és az ellenkező oldalra fordítja azt."
+            }
+          ]
+        },
+        {
+          "name": "Belső ferde hasizom (m. obliquus internus abdominis) – fázisos",
+          "category": "I. Elülső és oldalsó hasizmok",
+          "image": {
+            "src": "assets/muscles/obliquus-internus-abdominis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Belső ferde hasizom (m. obliquus internus abdominis) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray395.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 395",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Hasfal szerkezete",
+          "details": [
+            {
+              "type": "note",
+              "text": "A középső réteget alkotó izom, amelynek rostjai a külső ferde hasizomra merőlegesen, alulról felfelé és előre legyezőszerűen futnak."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az ágyéki pólya (fascia thoracolumbalis), a csípőtaréj és a lágyékszalag."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az alsó három borda (10–12. borda) alsó széle, a fehér vonal (linea alba) és a szeméremcsont."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kétoldali működéskor előrehajlítja a törzset, egyoldali működéskor pedig azonos oldalra hajlítja és azonos oldalra fordítja azt, miközben stabilizálja a medencét."
+            }
+          ]
+        },
+        {
+          "name": "Haránt hasizom (m. transversus abdominis) – fázisos (mély stabilizáló)",
+          "category": "I. Elülső és oldalsó hasizmok",
+          "image": {
+            "src": "assets/muscles/transversus-abdominis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Haránt hasizom (m. transversus abdominis) – fázisos (mély stabilizáló)",
+            "source": "https://commons.wikimedia.org/wiki/File:Transversus_abdominis.png",
+            "creator": "modified by Uwe Gille",
+            "license": "Public domain",
+            "credit": "Gray397.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Hasfal szerkezete",
+          "details": [
+            {
+              "type": "note",
+              "text": "A hasizmok legmélyebb rétege, amelynek vízszintes rostjai fűzőként ölelik körbe a derekat."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az alsó hat borda (7–12. borda) belső porcos felszíne, az ágyéki pólya (fascia thoracolumbalis), a csípőtaréj és a lágyékszalag."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A fehér vonal (linea alba) és a szeméremízület."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Nem hoz létre gerincmozgást, hanem a hasüregi nyomás fokozásával fűzőként összehúzza a hasfalat, és védi, stabilizálja az ágyéki gerincet."
+            }
+          ]
+        },
+        {
+          "name": "Négyszögletes ágyéki izom (m. quadratus lumborum) – tónusos",
+          "category": "II. Hátsó hasfal izma",
+          "image": {
+            "src": "assets/muscles/quadratus-lumborum-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Négyszögletes ágyéki izom (m. quadratus lumborum) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray1124.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 1124",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Hasfal szerkezete",
+          "details": [
+            {
+              "type": "note",
+              "text": "A hátsó hasfalat alkotó mély izom, amely az ellenoldali középső farizom segítőjeként járáskor megakadályozza a lengő láb oldali medencefél lesüllyedését."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőtaréj hátsó része és a csípő-ágyéki szalag (ligamentum iliolumbale)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A 12. borda alsó széle és az 1–4. ágyéki csigolya harántnyúlványai."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Egyoldali működéskor azonos oldalra hajlítja (laterálflexió) a törzset és emeli a medencét, kétoldali működéskor pedig rögzíti az ágyéki gerincet és segíti a kilégzést."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "slug": "csipo izmai",
+      "title": "Csipo izmai",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Horpaszizom (m. psoas major et minor) – tónusos",
+          "category": "I. Belső csípőizmok (Csípőhorpasz – m. iliopsoas)",
+          "image": {
+            "src": "assets/muscles/psoas-major-et-minor-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Horpaszizom (m. psoas major et minor) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray430_Psoas_Major.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 430  \n  \n \n\n  \n        \n \n This  is a      retouched picture     , which means that it has been digitally altered from its original version. Modifications:  Highlighted M. psoas major . The original can be viewed here:   Gray430.png :       . Modifications made by  Icewalker cs .",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A kis és nagy horpaszizomból álló erős csípőhajlító izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 12. háti és az 1–5. ágyéki csigolya teste és harántnyúlványai (Th12–L5)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont kistompora (trochanter minor femoris), a csípőizommal egyesülve."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Rögzített felsőtest mellett hajlítja a csípőt és emeli a combot, rögzített lábaknál előrebillenti a törzset, egyoldali működéskor pedig oldalra hajlítja az ágyéki gerincet."
+            }
+          ]
+        },
+        {
+          "name": "Csípőizom (m. iliacus) – tónusos",
+          "category": "I. Belső csípőizmok (Csípőhorpasz – m. iliopsoas)",
+          "image": {
+            "src": "assets/muscles/iliacus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Csípőizom (m. iliacus) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Iliacus_muscle01.png",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A horpaszizommal közös ínban egyesülő, legyezőszerű belső csípőizom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőlapát belső felszíne (fossa iliaca)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont kistompora (trochanter minor femoris)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Rögzített felsőtest mellett hajlítja (flexió) a csípőt és emeli a combot, rögzített alsó végtagnál pedig előrebillenti a medencét és a törzset."
+            }
+          ]
+        },
+        {
+          "name": "Széles combpólya feszítő izom (m. tensor fasciae latae) – tónusos",
+          "category": "II. Külső csípőizmok",
+          "image": {
+            "src": "assets/muscles/tensor-fasciae-latae-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Széles combpólya feszítő izom (m. tensor fasciae latae) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Tensor-fasciae-latae.png",
+            "creator": "colorized by Michael Gasperl",
+            "license": "Public domain",
+            "credit": "Gray's Anatomy",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőtaréj elülső-felső tövise (spina iliaca anterior superior)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combpólya megerősödött kötegén (tractus iliotibialis) keresztül a sípcsont külső bütykén."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Távolítja (abdukció), hajlítja (flexió) és befelé forgatja (berotáció) a combot a csípőízületben, valamint oldalról stabilizálja a térdet."
+            }
+          ]
+        },
+        {
+          "name": "Nagy farizom (m. gluteus maximus) – fázisos",
+          "category": "II. Külső csípőizmok",
+          "image": {
+            "src": "assets/muscles/gluteus-maximus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Nagy farizom (m. gluteus maximus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:202304_Gluteus_maximus_muscle.svg",
+            "creator": "DataBase Center for Life Science (DBCLS)",
+            "license": "CC BY 4.0",
+            "credit": "https://doi.org/10.7875/togopic.2023.085",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőlapát külső hátsó felszíne, a keresztcsont és a farkcsont hátsó felszíne, valamint az ülőgumó-keresztcsonti szalag (ligamentum sacrotuberale)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont farizmi érdessége (tuberositas glutea) és a széles combpólya (tractus iliotibialis)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Erőteljesen hátrafeszíti (extenzió) és kifelé forgatja (kirotáció) a combot, emellett részt vesz a csípő távolításában és a törzs felegyenesítésében."
+            }
+          ]
+        },
+        {
+          "name": "Középső és kis farizom (m. gluteus medius et minimus) – fázisos",
+          "category": "II. Külső csípőizmok",
+          "image": {
+            "src": "assets/muscles/gluteus-medius-et-minimus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Középső és kis farizom (m. gluteus medius et minimus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gluteus_medius_muscle.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray434.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "Különösen a hátulsó rostjaik hajlamosak a gyengülésre; járáskor megakadályozzák az ellenoldali medencefél lesüllyedését."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőlapát külső oldalsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont nagytompora (trochanter major femoris – a középső hátul-oldalt, a kis farizom elöl)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Összességében távolítják (abdukció) a combot és stabilizálják a medencét egy lábon álláskor, míg elülső rostjaik hajlítják és befelé, hátulsó rostjaik pedig feszítik és kifelé forgatják a csípőt."
+            }
+          ]
+        },
+        {
+          "name": "Körteképű izom (m. piriformis) – tónusos",
+          "category": "II. Külső csípőizmok",
+          "image": {
+            "src": "assets/muscles/piriformis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Körteképű izom (m. piriformis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Piriformis_muscle.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray434.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A keresztcsont elülső (belső) felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont nagytomporának felső csúcsa (trochanter major femoris)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kifelé forgatja (kirotáció) a kinyújtott combot, hajlított csípőnél pedig segíti annak távolítását."
+            }
+          ]
+        },
+        {
+          "name": "Négyszögű combizom (m. quadratus femoris) – tónusos",
+          "category": "II. Külső csípőizmok",
+          "image": {
+            "src": "assets/muscles/quadratus-femoris-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Négyszögű combizom (m. quadratus femoris) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Quadratus_femoris_muscle.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray434.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Csipo izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az ülőcsont ülőgumója (tuber ischiadicum)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont tomporok közötti taraja (crista intertrochanterica) a nagytompor hátoldalán."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Erőteljesen kifelé forgatja (kirotáció) a combot a csípőízületben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "slug": "comb izmai",
+      "title": "Comb izmai",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Négyfejű combizom (m. quadriceps femoris) – vegyes (lásd fejenként)",
+          "category": "I. Elülső combizmok (Feszítők)",
+          "image": {
+            "src": "assets/muscles/quadriceps-femoris-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Négyfejű combizom (m. quadriceps femoris) – vegyes (lásd fejenként)",
+            "source": "https://commons.wikimedia.org/wiki/File:202304_Quadriceps_femoris_muscle.svg",
+            "creator": "DataBase Center for Life Science (DBCLS)",
+            "license": "CC BY 4.0",
+            "credit": "https://doi.org/10.7875/togopic.2023.082",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "Négy fejből álló erős térdfeszítő izom, amely közös ínnal a térdkalácsot körülvéve a sípcsont érdességén tapad."
+            }
+          ]
+        },
+        {
+          "name": "Egyenes combizom (m. rectus femoris) – tónusos:",
+          "category": "I. Elülső combizmok (Feszítők)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rectus_femuris_muscle_measurment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Egyenes combizom (m. rectus femoris) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Rectus_femuris_muscle_measurment.jpg",
+            "creator": "Ashashyou",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőcsont elülső-alsó tövise (spina iliaca anterior inferior)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A térdkalácson (patella) keresztül a sípcsont érdességén (tuberositas tibiae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Két ízületet áthidalva egyszerre feszíti a térdet (extenzió) és hajlítja a csípőt (flexió)."
+            }
+          ]
+        },
+        {
+          "name": "Belső, külső és középső vaskosizom (m. vastus medialis, lateralis, intermedius) – fázisosak (különösen a medialis hajlamos a gyengülésre):",
+          "category": "I. Elülső combizmok (Feszítők)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Vastus_medialis_muscle.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Belső, külső és középső vaskosizom (m. vastus medialis, lateralis, intermedius) – fázisosak (különösen a medialis hajlamos a gyengülésre):",
+            "source": "https://commons.wikimedia.org/wiki/File:Vastus_medialis_muscle.png",
+            "creator": "modified by Uwe Gille",
+            "license": "Public domain",
+            "credit": "Gray430.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A combcsont elülső, oldalsó és hátulsó felszíne (linea aspera és a combcsont teste)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A közös négyfejű ínnal a térdkalácson át a sípcsont érdességén (tuberositas tibiae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Egyedüli feladatuk a térdízület erőteljes kinyújtása (extenzió) és a térdkalács stabilizálása."
+            }
+          ]
+        },
+        {
+          "name": "Szabóizom (m. sartorius) – tónusos",
+          "category": "I. Elülső combizmok (Feszítők)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Muscle_sartorius.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Szabóizom (m. sartorius) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Muscle_sartorius.png",
+            "creator": "Berichard",
+            "license": "CC BY-SA 3.0",
+            "credit": "travail personnel d'après Gray's anatomy public",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A test leghosszabb, ferdén lefutó szalagszerű izma."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A csípőtaréj elülső-felső tövise (spina iliaca anterior superior)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sípcsont belső bütyke alatt, a úgynevezett \"lúdláb\" (pes anserinus) területén."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hajlítja, távolítja és kifelé forgatja a csípőt, miközben hajlítja és befelé forgatja a térdet (törökülés-pozíció)."
+            }
+          ]
+        },
+        {
+          "name": "Kétfejű combizom (m. biceps femoris) – tónusos",
+          "category": "II. Hátulsó combizmok (Hajlítók – Hamstring izomcsoport)",
+          "image": {
+            "src": "assets/muscles/biceps-femoris-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Kétfejű combizom (m. biceps femoris) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Biceps_femoris_muscle_-_animation_1.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Hosszú feje az ülőgumón (tuber ischiadicum), rövid feje a combcsont hátulsó taraján (linea aspera)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A szárkapocscsont fejecskéjén (caput fibulae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hajlítja a térdet, kifelé forgatja a hajlított lábszárat, hosszú feje pedig hátrafeszíti (extenzió) a csípőt."
+            }
+          ]
+        },
+        {
+          "name": "Féliginas izom (m. semitendinosus) – tónusos",
+          "category": "II. Hátulsó combizmok (Hajlítók – Hamstring izomcsoport)",
+          "image": {
+            "src": "assets/muscles/semitendinosus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Féliginas izom (m. semitendinosus) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Semitendinosus.png",
+            "creator": "BodyParts3D/Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "BodyParts3D/Anatomography",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az ülőcsont ülőgumója (tuber ischiadicum)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sípcsont belső bütyke alatt (pes anserinus)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrafeszíti a csípőt, hajlítja a térdet és befelé forgatja a hajlított lábszárat."
+            }
+          ]
+        },
+        {
+          "name": "Félighártyás izom (m. semimembranosus) – tónusos",
+          "category": "II. Hátulsó combizmok (Hajlítók – Hamstring izomcsoport)",
+          "image": {
+            "src": "assets/muscles/semimembranosus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Félighártyás izom (m. semimembranosus) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Semimembranosus_muscle.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray434.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az ülőcsont ülőgumója (tuber ischiadicum)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sípcsont belső bütykének hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrafeszíti a csípőt, hajlítja a térdet és befelé forgatja a hajlított lábszárat."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú, rövid és nagy combközelítő izom (m. adductor longus, brevis, magnus) – tónusosak",
+          "category": "III. Belső combizmok (Közelítők – Adduktorok)",
+          "image": {
+            "src": "assets/muscles/adductor-longus-brevis-magnus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú, rövid és nagy combközelítő izom (m. adductor longus, brevis, magnus) – tónusosak",
+            "source": "https://commons.wikimedia.org/wiki/File:Adductor_longus.gif",
+            "creator": "BodyParts3D/Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "BodyParts3D/Anatomography",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szeméremcsont szárai és az ülőgumó."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont hátulsó érdes vonala (linea aspera), a nagy combközelítő esetében a combcsont belső bütyke feletti dudor is."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Közelítik (addukció) a combot a középvonalhoz, emellett részt vesznek a csípő hajlításában, feszítésében és forgatásában."
+            }
+          ]
+        },
+        {
+          "name": "Fésűizom (m. pectineus) – tónusos",
+          "category": "III. Belső combizmok (Közelítők – Adduktorok)",
+          "image": {
+            "src": "assets/muscles/pectineus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Fésűizom (m. pectineus) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Pectineus.png",
+            "creator": "modified by Uwe Gille",
+            "license": "Public domain",
+            "credit": "Gray430.png",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szeméremcsont felső ágának fésűszerű taraja (pecten ossis pubis)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A combcsont hátulsó felszínén, a kistompor alatt (linea pectinea)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Közelíti (addukció), hajlítja (flexió) és enyhén kifelé forgatja a combot a csípőízületben."
+            }
+          ]
+        },
+        {
+          "name": "Karcsúizom (m. gracilis) – tónusos",
+          "category": "III. Belső combizmok (Közelítők – Adduktorok)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Muscle_gracile.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Karcsúizom (m. gracilis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Muscle_gracile.png",
+            "creator": "Berichard",
+            "license": "CC BY-SA 3.0",
+            "credit": "travail personnel d'après Gray's Anatomy public",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Comb izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A comb belső oldalán függőlegesen végigfutó, két ízületet áthidaló lapos izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szeméremcsont alsó ága, a szeméremízület mellett."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sípcsont belső bütyke alatt (pes anserinus)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Közelíti a combot a csípőízületben, valamint hajlítja és befelé forgatja a lábszárat a térdízületben."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "slug": "lábszár izmai",
+      "title": "Lábszár izmai",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Felületes flexorok: Háromfejű lábikraizom (m. triceps surae)",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/triceps-surae-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Felületes flexorok: Háromfejű lábikraizom (m. triceps surae)",
+            "source": "https://commons.wikimedia.org/wiki/File:Manual_segmentation_of_the_muscles_of_triceps_surae.png",
+            "creator": "Kiros Karamanidis, Gaspar Epro, Matthias König, Falk Mersmann, and Adamantios Arampatzis",
+            "license": "CC BY 4.0",
+            "credit": "Karamanidis K, Epro G, König M, Mersmann F and Arampatzis A (2019) Simplified Triceps Surae Muscle Volume Assessment in Older Adults. Front. Physiol. 10:1299. doi: 10.3389/fphys.2019.01299  https://www.frontiersin.org/articles/10.3389/fphys.2019.01299/full",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "Közös Achilles-ínnal a sarokcsont gumóján – tuber calcanei – tapadó vádliizomzat."
+            }
+          ]
+        },
+        {
+          "name": "Kétfejű lábikraizom (m. gastrocnemius) – tónusos:",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/gastrocnemius-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Kétfejű lábikraizom (m. gastrocnemius) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gastrocnemius_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A combcsont belső és külső bütyke (epicondylus medialis et lateralis femoris)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az Achilles-ínon (tendo calcaneus) keresztül a sarokcsont gumója."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Két ízületet áthidalva lefeszíti a lábfejet (plantarflexió), emellett hajlítja és enyhén kifelé forgatja a térdet."
+            }
+          ]
+        },
+        {
+          "name": "Gázlóizom (m. soleus) – tónusos:",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/soleus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Gázlóizom (m. soleus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Soleus_muscle.jpg",
+            "creator": "Anatomist90",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont és a szárkapocscsont hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az Achilles-ínon keresztül a sarokcsont gumója."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kizárólag a bokaízületre hatva erőteljesen lefeszíti a lábfejet (plantarflexió) és stabilizálja a lábszárat állás közben."
+            },
+            {
+              "type": "subnote",
+              "text": "2. Mély flexorok"
+            }
+          ]
+        },
+        {
+          "name": "Térdárki izom (m. popliteus) – tónusos:",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/popliteus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Térdárki izom (m. popliteus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_popliteus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A combcsont külső bütyke és a térdízületi tok."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sípcsont hátulsó felszínének felső része."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Megindítja a nyújtott térd hajlítását (berotálja a lábszárat), és hátrahúzza a külső ízületi porcot (meniscust), védve azt a becsípődéstől."
+            }
+          ]
+        },
+        {
+          "name": "Hátsó sípcsonti izom (m. tibialis posterior) – tónusos (gyakran gyengülésre is hajlamos, de tónusosan feszül be):",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/tibialis-posterior-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hátsó sípcsonti izom (m. tibialis posterior) – tónusos (gyakran gyengülésre is hajlamos, de tónusosan feszül be):",
+            "source": "https://commons.wikimedia.org/wiki/File:Inferior_view_of_tibialis_posterior_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont, a szárkapocscsont és a köztük lévő csontközötti hártya hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sajkacsont és az ékcsontok talpi felszíne (belboka mögött fut le)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefeszíti (plantarflexió) és befelé fordítja (inverzió/szupináció) a lábfejet, miközben aktívan tartja a hosszanti lábboltozatot."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú ujjhajlító izom (m. flexor digitorum longus) – tónusos:",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/flexor-digitorum-longus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú ujjhajlító izom (m. flexor digitorum longus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_flexor_digitorum_longus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A 2–5. lábujj körömperceinek talpi alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Behajlítja a 2–5. lábujjat, és segíti a lábfej lefeszítését (plantarflexió) és befelé fordítását."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú öregujjhajlító izom (m. flexor hallucis longus) – tónusos:",
+          "category": "I. Hátulsó lábszárizmok (Flexorok – Hajlítók)",
+          "image": {
+            "src": "assets/muscles/flexor-hallucis-longus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú öregujjhajlító izom (m. flexor hallucis longus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_flexor_hallucis_longus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont hátulsó felszínének alsó kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az öregujj (nagylábujj) körömpercének talpi alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Behajlítja az öregujjat (különösen elrugaszkodáskor), valamint segíti a lábfej lefeszítését és a lábboltozat megtartását."
+            }
+          ]
+        },
+        {
+          "name": "Elülső sípcsonti izom (m. tibialis anterior) – fázisos",
+          "category": "II. Elülső lábszárizmok (Extenzorok – Feszítők)",
+          "image": {
+            "src": "assets/muscles/tibialis-anterior-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Elülső sípcsonti izom (m. tibialis anterior) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Anterior_compartment_of_leg_-_Tibialis_anterior.png",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont külső bütyke és oldalsó felszíne, valamint a csontközötti hártya."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A belső ékcsont és az első lábközépcsont alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé húzza (dorsalflexió) és befelé fordítja (szupináció/inverzió) a lábfejet, miközben emeli a belső lábboltozatot."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú öregujjfeszítő izom (m. extensor hallucis longus) – fázisos",
+          "category": "II. Elülső lábszárizmok (Extenzorok – Feszítők)",
+          "image": {
+            "src": "assets/muscles/extensor-hallucis-longus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú öregujjfeszítő izom (m. extensor hallucis longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Extensor_hallucis_longus_muscle_-_animation.gif",
+            "creator": "Was a bee",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data is generated by  DBCLS",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont elülső felszínének középső része és a csontközötti hártya."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az öregujj körömpercének háti alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé feszíti (extenzió) az öregujjat, és segíti a lábfej felfelé húzását (dorsalflexió)."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú ujjfeszítő izom (m. extensor digitorum longus) – fázisos",
+          "category": "II. Elülső lábszárizmok (Extenzorok – Feszítők)",
+          "image": {
+            "src": "assets/muscles/extensor-digitorum-longus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú ujjfeszítő izom (m. extensor digitorum longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Extensor_digitorum_longus_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont külső bütyke és a szárkapocscsont elülső felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A 2–5. lábujj közép- és körömperceinek háti felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé feszíti a 2–5. lábujjat, valamint segíti a lábfej felfelé húzását (dorsalflexió) és kifelé fordítását (pronáció)."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú szárkapcsi izom (m. peroneus / fibularis longus) – fázisos",
+          "category": "III. Oldalsó lábszárizmok (Szárkapcsi izmok – Peroneusok / Fibularisok)",
+          "image": {
+            "src": "assets/muscles/peroneus-fibularis-longus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú szárkapcsi izom (m. peroneus / fibularis longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Inferior_view_fibularis_longus_muscle_-_anterior.png",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont fejecskéje és felső kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A külboka mögött és a talp alatt átfutva a belső ékcsonton és az első lábközépcsont alapján."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kifelé fordítja (pronáció/everzió) és lefeszíti (plantarflexió) a lábfejet, miközben feszíti a haránt lábboltozatot."
+            }
+          ]
+        },
+        {
+          "name": "Rövid szárkapcsi izom (m. peroneus / fibularis brevis) – fázisos",
+          "category": "III. Oldalsó lábszárizmok (Szárkapcsi izmok – Peroneusok / Fibularisok)",
+          "image": {
+            "src": "assets/muscles/peroneus-fibularis-brevis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Rövid szárkapcsi izom (m. peroneus / fibularis brevis) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Fibularis_brevis_muscle_-_anterior_view.png",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Lábszár izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont külső felszínének alsó kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A külboka mögött elhaladva az 5. lábközépcsont alapjának dudorán."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kifelé fordítja (pronáció/everzió) és enyhén lefeszíti a lábfejet, oldalról stabilizálva a bokaízületet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s7",
+      "slug": "boka izmai",
+      "title": "Boka izmai",
+      "intro": [
+        {
+          "type": "note",
+          "text": "A sípcsont és a szárkapocscsont elülső élei között fekszenek, és mindhárom izom felfelé hajlítja a lábat a bokaízületben."
+        },
+        {
+          "type": "note",
+          "text": "A külső lábszélt emelő izomcsoport, amelyek inai a külboka mögött megkerülve futnak a talpra."
+        }
+      ],
+      "muscles": [
+        {
+          "name": "Felületes flexor: Háromfejű lábikraizom (m. triceps surae)",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/triceps-surae-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Felületes flexor: Háromfejű lábikraizom (m. triceps surae)",
+            "source": "https://commons.wikimedia.org/wiki/File:Manual_segmentation_of_the_muscles_of_triceps_surae.png",
+            "creator": "Kiros Karamanidis, Gaspar Epro, Matthias König, Falk Mersmann, and Adamantios Arampatzis",
+            "license": "CC BY 4.0",
+            "credit": "Karamanidis K, Epro G, König M, Mersmann F and Arampatzis A (2019) Simplified Triceps Surae Muscle Volume Assessment in Older Adults. Front. Physiol. 10:1299. doi: 10.3389/fphys.2019.01299  https://www.frontiersin.org/articles/10.3389/fphys.2019.01299/full",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A legerősebb talphajlító izom, amely közös Achilles-ínnal a sarokcsont gumóján tapad."
+            }
+          ]
+        },
+        {
+          "name": "Kétfejű lábikraizom (m. gastrocnemius) – inkább fázisos (a talajtól való elrugaszkodásnál dolgozik; kétízületi jellege miatt hajlamos a rövidülésre is):",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/gastrocnemius-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Kétfejű lábikraizom (m. gastrocnemius) – inkább fázisos (a talajtól való elrugaszkodásnál dolgozik; kétízületi jellege miatt hajlamos a rövidülésre is):",
+            "source": "https://commons.wikimedia.org/wiki/File:Gastrocnemius_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A combcsont belső és külső bütyke (epicondylus medialis et lateralis femoris)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az Achilles-ínon (tendo calcaneus) keresztül a sarokcsont gumója."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Nyújtott térd mellett a legerősebben hajlítja lefelé a talpat (plantarflexió), és segíti az elrugaszkodást."
+            }
+          ]
+        },
+        {
+          "name": "Gázlóizom (m. soleus) – tónusos (térdtől független tartóizom, például ülésből való felálláskor érvényesül):",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/soleus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Gázlóizom (m. soleus) – tónusos (térdtől független tartóizom, például ülésből való felálláskor érvényesül):",
+            "source": "https://commons.wikimedia.org/wiki/File:Soleus_muscle.jpg",
+            "creator": "Anatomist90",
+            "license": "CC BY-SA 3.0",
+            "credit": "Own work",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont és a szárkapocscsont hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az Achilles-ínon keresztül a sarokcsont gumója."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "A térd helyzetétől függetlenül lefelé hajlítja a talpat (plantarflexió), és álláskor stabilizálja a bokát."
+            },
+            {
+              "type": "subnote",
+              "text": "2. Mély flexorok"
+            }
+          ]
+        },
+        {
+          "name": "(A térdárki izom – m. popliteus – a bokára nincs hatással, csak a térdre.)",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/popliteus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – (A térdárki izom – m. popliteus – a bokára nincs hatással, csak a térdre.)",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_popliteus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "note",
+              "text": "A jegyzet ezt az izomcsoportot megnevezi, de külön eredést, tapadást vagy mozgást nem részletez."
+            }
+          ]
+        },
+        {
+          "name": "Hátsó sípcsonti izom (m. tibialis posterior) – tónusos:",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/tibialis-posterior-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hátsó sípcsonti izom (m. tibialis posterior) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Inferior_view_of_tibialis_posterior_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont, a szárkapocscsont és a csontközötti hártya hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A sajkacsont és az ékcsontok talpi felszíne (a belboka mögött futva)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefelé mozgatja a lábat a bokaízületben (plantarflexió), valamint kismértékben befelé forgatja azt (szupináció / inverzió)."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú ujjhajlító izom (m. flexor digitorum longus) – tónusos:",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/flexor-digitorum-longus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú ujjhajlító izom (m. flexor digitorum longus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_flexor_digitorum_longus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A 2–5. lábujj körömperceinek talpi alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefelé hajlítja a talpat és a 2–5. lábujjat (plantarflexió), valamint enyhén befelé forgatja a talpat (szupináció / inverzió)."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú öregujjhajlító izom (m. flexor hallucis longus) – tónusos:",
+          "category": "I. Hátulsó csoport (Flexorok – Talphajlítók)",
+          "image": {
+            "src": "assets/muscles/flexor-hallucis-longus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Hosszú öregujjhajlító izom (m. flexor hallucis longus) – tónusos:",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray439-Musculus_flexor_hallucis_longus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 439",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont hátulsó felszínének alsó kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az öregujj (nagylábujj) körömpercének talpi alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Behajlítja az öregujjat (plantarflexió), emellett lefelé mozgatja és enyhén befelé forgatja a lábfejet."
+            }
+          ]
+        },
+        {
+          "name": "Elülső sípcsonti izom (m. tibialis anterior) – fázisos",
+          "category": "II. Elülső csoport (Extenzorok – Lábháti feszítők)",
+          "image": {
+            "src": "assets/muscles/tibialis-anterior-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Elülső sípcsonti izom (m. tibialis anterior) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Anterior_compartment_of_leg_-_Tibialis_anterior.png",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont külső bütyke, oldalsó felszíne és a csontközötti hártya."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A belső ékcsont és az első lábközépcsont alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé hajlítja (dorsalflexió) és befelé forgatja (inverzió / szupináció) a lábat, miközben fenntartja a haránt és a belső hosszanti lábboltozatot."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú öregujjfeszítő izom (m. extensor hallucis longus) – fázisos",
+          "category": "II. Elülső csoport (Extenzorok – Lábháti feszítők)",
+          "image": {
+            "src": "assets/muscles/extensor-hallucis-longus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú öregujjfeszítő izom (m. extensor hallucis longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Extensor_hallucis_longus_muscle_-_animation.gif",
+            "creator": "Was a bee",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data is generated by  DBCLS",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont elülső felszínének középső része és a csontközötti hártya."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az öregujj körömpercének háti alapja."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé hajlítja a lábfejet a bokaízületben, valamint a lábfej felé húzza (dorsalflexió) az öregujjat."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú lábujjakat feszítő izom (m. extensor digitorum longus) – fázisos",
+          "category": "II. Elülső csoport (Extenzorok – Lábháti feszítők)",
+          "image": {
+            "src": "assets/muscles/extensor-digitorum-longus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú lábujjakat feszítő izom (m. extensor digitorum longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Extensor_digitorum_longus_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A sípcsont külső bütyke és a szárkapocscsont elülső felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A 2–5. lábujj közép- és körömperceinek háti felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felfelé hajlítja a lábfejet a bokaízületben, és a lábfej felé feszíti (dorsalflexió) a 2–5. lábujjat."
+            }
+          ]
+        },
+        {
+          "name": "Hosszú szárkapcsi izom (m. fibularis / peroneus longus) – fázisos",
+          "category": "III. Oldalsó csoport (Szárkapcsi izmok – Peroneusok / Fibularisok)",
+          "image": {
+            "src": "assets/muscles/fibularis-peroneus-longus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Hosszú szárkapcsi izom (m. fibularis / peroneus longus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Inferior_view_fibularis_longus_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS) [2]",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D [1]",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont fejecskéje és felső kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A külboka mögött és a talp alatt keresztben futva a belső ékcsonton és az első lábközépcsont alapján."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefelé süllyeszti a lábat a bokaízületben (plantarflexió), emeli a külső lábszélt az alsó ugróízületben (pronáció), és jelentős szerepe van a harántboltozat fenntartásában."
+            }
+          ]
+        },
+        {
+          "name": "Rövid szárkapcsi izom (m. fibularis / peroneus brevis) – fázisos",
+          "category": "III. Oldalsó csoport (Szárkapcsi izmok – Peroneusok / Fibularisok)",
+          "image": {
+            "src": "assets/muscles/fibularis-peroneus-brevis-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Rövid szárkapcsi izom (m. fibularis / peroneus brevis) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Fibularis_brevis_muscle_-_animation.gif",
+            "creator": "Polygon data were generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data are from BodyParts3D",
+            "fallback": "assets/global.webp"
+          },
+          "imageLabel": "Boka izmai",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A szárkapocscsont külső felszínének alsó kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A külboka mögött elhaladva az 5. lábközépcsont alapjának dudorán."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Lefelé süllyeszti a lábat (plantarflexió) és emeli a külső lábszélt (pronáció), stabilizálva a boka külső oldalát."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s8",
+      "slug": "a vállöv",
+      "title": "a vállöv",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Nagy mellizom (m. pectoralis major) – tónusos",
+          "category": "I. A vállöv elülső (anterior) izmai",
+          "image": {
+            "src": "assets/muscles/pectoralis-major-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Nagy mellizom (m. pectoralis major) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray410_pectoralis_major.png",
+            "creator": "Arcadian : \n derivative work:  Lies Van Rompaey  (  talk  )",
+            "license": "Public domain",
+            "credit": "Gray410.png",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Kulcscsonti feje a kulcscsont belső feléről, szegycsonti-bordai feje a szegycsont elülső felszínéről, a felső hat borda porcos részéről, valamint a külső ferde hasizom ináról."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont nagy gumójának taraja (crista tuberculi majoris humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Közelíti (addukció) és befelé forgatja (berotáció) a felkart, felső rostjai emelik a kart, alsó rostjai pedig lefelé húzzák a magas tartásban lévő kart."
+            }
+          ]
+        },
+        {
+          "name": "Kis mellizom (m. pectoralis minor) – tónusos",
+          "category": "I. A vállöv elülső (anterior) izmai",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Pectoralis_minor_muscle_and_shoulder_blade.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Kis mellizom (m. pectoralis minor) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Pectoralis_minor_muscle_and_shoulder_blade.png",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Anatomography ( setteing page  of this image.)",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "note",
+              "text": "A nagy mellizom alatt elhelyezkedő, rövidülésre erősen hajlamos izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 3–5. borda elülső, porcos részén."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka hollócsőrnyúlványa (processus coracoideus)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Stabilizálja, valamint előre és lefelé húzza a lapockát a mellkasfalon, rögzített lapocka mellett pedig emeli a bordákat belégzéskor."
+            }
+          ]
+        },
+        {
+          "name": "Elülső fűrészizom (m. serratus anterior) – fázisos",
+          "category": "I. A vállöv elülső (anterior) izmai",
+          "image": {
+            "src": "assets/muscles/serratus-anterior-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Elülső fűrészizom (m. serratus anterior) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:1105_Anterior_and_Posterior_Views_of_Muscles.jpg",
+            "creator": "OpenStax",
+            "license": "CC BY 4.0",
+            "credit": "https://cnx.org/contents/FPtK1zmh@8.25:fEI3C8Ot@10/Preface",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "note",
+              "text": "A mellkasfalon fekvő, legyező alakú lapockastabilizáló izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az 1–9. borda külső felszínén, csipkézetten."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka belső (mediális) szélének elülső felszíne és alsó szöglete."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "A mellkasfalhoz szorítja a lapockát, előrehúzza és felfelé forgatja azt (lehetővé téve a kar vízszintes fölé emelését), emellett légzési segédizomként is működik."
+            }
+          ]
+        },
+        {
+          "name": "Trapézizom / Csuklyásizom (m. trapezius) – vegyes (felső része tónusos, középső és alsó része fázisos)",
+          "category": "II. A vállöv hátulsó (posterior) izmai",
+          "image": {
+            "src": "assets/muscles/trapezius-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Trapézizom / Csuklyásizom (m. trapezius) – vegyes (felső része tónusos, középső és alsó része fázisos)",
+            "source": "https://commons.wikimedia.org/wiki/File:Trapezius_Gray409.PNG",
+            "creator": "Mikael Häggström .\n  When using this image in external works, it may be cited as:\n \n   Häggström, Mikael (2014). \" Medical gallery of Mikael Häggström 2014 \".  WikiJournal of Medicine   1  (2).   DOI  : 10.15347/wjm/2014.008 .    ISSN     2002-4436 .   Public Domain .  \n or\n \n   By Mikael Häggström, used with permission.",
+            "license": "Public domain",
+            "credit": "Image:Gray409.png",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A nyakszirtcsont tarkóvonala, a tarkószalag, valamint a 7. nyaki és az összes háti csigolya tövisnyúlványa (C7–Th12)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A kulcscsont külső harmada, a vállcsúcs (acromion) és a lapockatövis (spina scapulae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Felső része emeli a vállövet, középső része a gerinc felé közelíti a lapockát, alsó része pedig lefelé húzza és felfelé forgatja azt."
+            }
+          ]
+        },
+        {
+          "name": "Nagy rombuszizom (m. rhomboideus major) – fázisos",
+          "category": "II. A vállöv hátulsó (posterior) izmai",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Rhomboid_major_muscle_animation_small.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Nagy rombuszizom (m. rhomboideus major) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Rhomboid_major_muscle_animation_small.gif",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 2–5. háti csigolya tövisnyúlványai és szalagjai (Th2–Th5)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka belső (mediális) széle, a lapockatövis alatt."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "A mellkasfalhoz szorítja, a gerinc felé közelíti (retrakció) és kissé felfelé húzza a lapockát."
+            }
+          ]
+        },
+        {
+          "name": "Kis rombuszizom (m. rhomboideus minor) – fázisos",
+          "category": "II. A vállöv hátulsó (posterior) izmai",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Rhomboid_minor_muscle_animation_small.gif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Kis rombuszizom (m. rhomboideus minor) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Rhomboid_minor_muscle_animation_small.gif",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 7. nyaki és az 1–2. háti csigolya tövisnyúlványai (C7–Th2)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka belső (mediális) széle, közvetlenül a lapockatövis magasságában."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "A nagy rombuszizommal együttműködve a mellkasfalhoz rögzíti, a gerinc felé húzza és enyhén emeli a lapockát."
+            }
+          ]
+        },
+        {
+          "name": "Lapockaemelő izom (m. levator scapulae) – tónusos",
+          "category": "II. A vállöv hátulsó (posterior) izmai",
+          "image": {
+            "src": "assets/muscles/levator-scapulae-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Lapockaemelő izom (m. levator scapulae) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Levator_scapulae_muscle_-animation_1.gif",
+            "creator": "Polygon data is generated by Database Center for Life Science (DBCLS)",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "Polygon data is from BodyParts3D",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Az 1–4. nyakcsigolya harántnyúlványai (C1–C4)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A lapocka felső szöglete (angulus superior scapulae), a kis rombuszizom tapadása felett."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Emeli a lapockát és lefelé (befelé) billenti annak ízületi vápáját, rögzített váll mellett pedig oldalra hajlítja a nyakat."
+            }
+          ]
+        },
+        {
+          "name": "Széles hátizom (m. latissimus dorsi) – tónusos",
+          "category": "II. A vállöv hátulsó (posterior) izmai",
+          "image": {
+            "src": "assets/muscles/latissimus-dorsi-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Széles hátizom (m. latissimus dorsi) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:202304_Latissimus_dorsi_muscle.svg",
+            "creator": "DataBase Center for Life Science (DBCLS)",
+            "license": "CC BY 4.0",
+            "credit": "https://doi.org/10.7875/togopic.2023.084",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "a vállöv",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A 7–12. háti és az összes ágyéki csigolya tövisnyúlványa, a keresztcsont, az ágyéki pólya (fascia thoracolumbalis), a csípőtaréj és az alsó 3–4 borda."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont kis gumójának taraja (crista tuberculi minoris humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hátrahúzza (extenzió), a törzshöz közelíti (addukció) és befelé forgatja a felkart, emellett légzési segédizomként is működik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s9",
+      "slug": "a rotátorköpeny",
+      "title": "A rotátorköpeny",
+      "intro": [
+        {
+          "type": "text",
+          "text": "Négy izomból álló mély stabilizáló egység, amely a karcsont fejét a vállízületi vápában tartja, és megóvja az ízületi tokot a becsípődéstől."
+        }
+      ],
+      "muscles": [
+        {
+          "name": "Lapocka alatti izom (m. subscapularis) – tónusos",
+          "category": "I. A rotátorköpeny izmai (SITS izomcsoport)",
+          "image": {
+            "src": "assets/muscles/subscapularis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Lapocka alatti izom (m. subscapularis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_subscapularis.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A lapocka elülső, bordák felőli felszíne (fossa subscapularis)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont kis gumója (tuberculum minus humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Befelé forgatja (berotáció) és a törzshöz közelíti (addukció) a felkart, miközben elölről stabilizálja a vállízületet."
+            }
+          ]
+        },
+        {
+          "name": "Tövis feletti izom (m. supraspinatus) – tónusos / túlterhelésre hajlamos",
+          "category": "I. A rotátorköpeny izmai (SITS izomcsoport)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/5/55/Gray_%E2%80%94_musculus_supraspinatus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Tövis feletti izom (m. supraspinatus) – tónusos / túlterhelésre hajlamos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_supraspinatus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A lapockatövis feletti árok (fossa supraspinata)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont nagy gumójának legfelső benyomata (tuberculum majus humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Megindítja a kar törzstől való távolítását (abdukció) az első 15–30 fokban, és felülről az ízületi vápába húzza a felkarcsont fejét."
+            }
+          ]
+        },
+        {
+          "name": "Tövis alatti izom (m. infraspinatus) – fázisos",
+          "category": "I. A rotátorköpeny izmai (SITS izomcsoport)",
+          "image": {
+            "src": "assets/muscles/infraspinatus-muscle-anatomy.jpg",
+            "alt": "OpenStax anatómiai ábra – Tövis alatti izom (m. infraspinatus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Infraspinatus_muscle_animation.gif",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A lapockatövis alatti árok (fossa infraspinata)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont nagy gumójának középső benyomata (tuberculum majus humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "A vállízület legerősebb kifelé forgató (kirotáló) izma, amely hátulról is stabilizálja a felkarcsont fejét."
+            }
+          ]
+        },
+        {
+          "name": "Kis görgetegizom (m. teres minor) – fázisos",
+          "category": "I. A rotátorköpeny izmai (SITS izomcsoport)",
+          "image": {
+            "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gray_%E2%80%94_musculus_teres_minor.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "alt": "OpenStax anatómiai ábra – Kis görgetegizom (m. teres minor) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_teres_minor.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A lapocka külső (hónalji) szélének felső kétharmada."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont nagy gumójának alsó benyomata (tuberculum majus humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kifelé forgatja (kirotáció) és enyhén a törzshöz közelíti a felkart, miközben hátulról rögzíti a vállízületet."
+            }
+          ]
+        },
+        {
+          "name": "Nagy görgetegizom (m. teres major) – tónusos",
+          "category": "II. A rotátorköpenyen kívüli vállizmok",
+          "image": {
+            "src": "assets/muscles/teres-major-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Nagy görgetegizom (m. teres major) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_teres_major.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "note",
+              "text": "Nem része a rotátorköpenynek; működésében a széles hátizom kis segítője."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A lapocka alsó szögletének hátulsó felszíne."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont kis gumójának taraja (crista tuberculi minoris humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Rögzített lapocka mellett befelé forgatja (berotáció), a törzshöz közelíti (addukció) és hátrahúzza (extenzió) a felkart."
+            }
+          ]
+        },
+        {
+          "name": "Deltaizom (m. deltoideus) – vegyes (elülső része tónusos, középső és különösen a hátsó része fázisos)",
+          "category": "II. A rotátorköpenyen kívüli vállizmok",
+          "image": {
+            "src": "assets/muscles/deltoideus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Deltaizom (m. deltoideus) – vegyes (elülső része tónusos, középső és különösen a hátsó része fázisos)",
+            "source": "https://commons.wikimedia.org/wiki/File:Deltoid_Muscle.png",
+            "creator": "DrJanaOfficial",
+            "license": "CC BY 4.0",
+            "credit": "Own work ; Full video: https://www.youtube.com/watch?v=tEJeHlXr7z4",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A rotátorköpeny",
+          "details": [
+            {
+              "type": "note",
+              "text": "A váll lekerekített kontúrját adó, három részből álló felületes izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A kulcscsont külső harmada, a vállcsúcs (acromion) és a lapockatövis (spina scapulae)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A felkarcsont külső oldalán található deltaérdesség (tuberositas deltoidea humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Fő feladata a kar vízszintesig való távolítása (abdukció), miközben elülső rostjai előreemelik és befelé, hátulsó rostjai pedig hátrahúzzák és kifelé forgatják a kart."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s10",
+      "slug": "a konyok",
+      "title": "A konyok",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Kétfejű karizom (m. biceps brachii) – tónusos",
+          "category": "I. A könyök hajlító izmai (Flexorok)",
+          "image": {
+            "src": "assets/muscles/biceps-brachii-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Kétfejű karizom (m. biceps brachii) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Biceps_brachii_muscle02.png",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A konyok",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Hosszú feje a lapocka ízületi vápája feletti gumón (tuberculum supraglenoidale), rövid feje a lapocka hollócsőrnyúlványán (processus coracoideus)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az orsócsont érdességén (tuberositas radii) és az alkar pólyáján."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hajlítja (flexió) és kifelé fordítja (szupinálja) az alkart a könyökízületben, valamint segíti a felkar előreemelését."
+            }
+          ]
+        },
+        {
+          "name": "Karizom (m. brachialis) – tónusos",
+          "category": "I. A könyök hajlító izmai (Flexorok)",
+          "image": {
+            "src": "assets/muscles/brachialis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Karizom (m. brachialis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Brachialis_muscle03.png",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A konyok",
+          "details": [
+            {
+              "type": "note",
+              "text": "A bicepsz alatt mélyen elhelyezkedő, legtisztább könyökhajlító izom."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A felkarcsont elülső felszínének alsó felén."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A singcsont érdességén (tuberositas ulnae), közvetlenül a könyökízület alatt."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Az alkar elfordított helyzetétől függetlenül erőteljesen hajlítja (flexió) a könyökízületet."
+            }
+          ]
+        },
+        {
+          "name": "Kar-orsócsonti izom (m. brachioradialis) – tónusos",
+          "category": "I. A könyök hajlító izmai (Flexorok)",
+          "image": {
+            "src": "assets/muscles/brachioradialis-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Kar-orsócsonti izom (m. brachioradialis) – tónusos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_brachioradialis.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A konyok",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A felkarcsont külső (oldalsó) élének alsó harmadán."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "Az orsócsont íróvesszőnyúlványa (processus styloideus radii) felett, a csukló közelében."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Hajlítja a könyököt (különösen középállású, \"kalapács\" kéztartásnál), és a szélső helyzetekből középállásba forgatja az alkart."
+            }
+          ]
+        },
+        {
+          "name": "Háromfejű karizom (m. triceps brachii) – vegyes (hosszú feje hajlamos a rövidülésre/tónusos, a külső és belső feje inkább fázisos)",
+          "category": "II. A könyök feszítő izmai (Extenzorok)",
+          "image": {
+            "src": "assets/muscles/triceps-brachii-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Háromfejű karizom (m. triceps brachii) – vegyes (hosszú feje hajlamos a rövidülésre/tónusos, a külső és belső feje inkább fázisos)",
+            "source": "https://commons.wikimedia.org/wiki/File:Triceps_brachii_muscle02.png",
+            "creator": "Anatomography",
+            "license": "CC BY-SA 2.1 jp",
+            "credit": "en:Anatomography  ( setting page  of this image)",
+            "fallback": "assets/axial.webp"
+          },
+          "imageLabel": "A konyok",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Hosszú feje a lapocka ízületi vápája alatti gumón (tuberculum infraglenoidale), külső és belső (mély) feje a felkarcsont hátulsó felszínén."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A singcsont könyökcsúcsán (olecranon ulnae)."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Erőteljesen kinyújtja (extenzió) a könyökízületet és stabilizálja azt nyújtott helyzetben, hosszú feje pedig hátrahúzza és a törzshöz közelíti a felkart."
+            }
+          ]
+        },
+        {
+          "name": "Könyökizom (m. anconeus) – fázisos",
+          "category": "II. A könyök feszítő izmai (Extenzorok)",
+          "image": {
+            "src": "assets/muscles/anconeus-muscle-anatomy.png",
+            "alt": "OpenStax anatómiai ábra – Könyökizom (m. anconeus) – fázisos",
+            "source": "https://commons.wikimedia.org/wiki/File:Gray_%E2%80%94_musculus_anconeus.png",
+            "creator": "Henry Vandyke Carter",
+            "license": "Public domain",
+            "credit": "Henry Gray  (1918)        Anatomy of the Human Body       (See \"Book\" section below) \n  Bartleby.com :  Gray's Anatomy ,  Plate 410",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "A konyok",
+          "details": [
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "A felkarcsont külső könyökdudorán (epicondylus lateralis humeri)."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A singcsont felső, külső-hátulsó felszínén."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Segíti a könyökízület feszítését (extenzió), és megfeszíti az ízületi tokot, védve azt a becsípődéstől."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s11",
+      "slug": "az alkar",
+      "title": "Az alkar",
+      "intro": [],
+      "muscles": [
+        {
+          "name": "Az alkar",
+          "category": "Áttekintés",
+          "image": {
+            "src": "assets/muscles/forearm-flexor-extensor-muscles-anatomy.webp",
+            "alt": "OpenStax anatómiai ábra – Az alkar",
+            "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/11-5-muscles-of-the-pectoral-girdle-and-upper-limbs",
+            "creator": "OpenStax",
+            "license": "CC BY 4.0",
+            "credit": "OpenStax Anatomy & Physiology 2e",
+            "fallback": "assets/upper.webp"
+          },
+          "imageLabel": "Az alkar",
+          "details": [
+            {
+              "type": "note",
+              "text": "Az alkar belső, tenyér felőli oldalán futó izomcsoport, amely a fogóerőért felel."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Főként a felkarcsont belső könyökdudorán (epicondylus medialis humeri), valamint az alkarcsontok elülső felszínén."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A kéztőcsontokon, a kézközépcsontok tenyéri alapján és az ujjak ujjperceinek tenyéri oldalán."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Tenyér felé hajlítják (palmarflexió) a csuklót, ökölbe szorítják az ujjakat, és részben befelé forgatják (pronálják) az alkart."
+            },
+            {
+              "type": "note",
+              "text": "Az alkar külső, kézhát felőli oldalán futó izomcsoport, amely a fogás elengedéséért és a csukló stabilizálásáért felel."
+            },
+            {
+              "type": "fact",
+              "label": "Eredés",
+              "value": "Főként a felkarcsont külső könyökdudorán (epicondylus lateralis humeri), valamint az alkarcsontok hátulsó felszínén."
+            },
+            {
+              "type": "fact",
+              "label": "Tapadás",
+              "value": "A kézközépcsontok kézháti alapján és az ujjak ujjperceinek kézháti oldalán."
+            },
+            {
+              "type": "fact",
+              "label": "Mozgás",
+              "value": "Kézhát felé hátrafeszítik (dorsalflexió) a csuklót, kinyújtják az ujjakat az ökölből, és részben kifelé forgatják (szupinálják) az alkart."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

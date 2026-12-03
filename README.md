@@ -1,10 +1,18 @@
 # Anatómia
 
-Statikus, böngészőben közvetlenül megnyitható anatómiai áttekintő. Nincs buildlépés és nincs Node.js-függőség.
+Statikus anatómiai áttekintő. Az izom-, csont- és ízületadatok a `data/` könyvtár JSON-fájljaiból töltődnek be. A három modulban testtájak szerint rendezett, kereshető kártyák jelennek meg. Nincs buildlépés és nincs Node.js-függőség.
 
-## Helyi megnyitás
+## Helyi kipróbálás
 
-Nyisd meg az `index.html` fájlt böngészőben. Az oldal alapértelmezésben az **Izomzat** modult mutatja. A **Csontok** és **Ízületek** választó már működik; ezekhez később kerül tartalom.
+A JSON fájl miatt az oldalt helyi statikus webszerverről nyisd meg. A repó mappájában futtasd:
+
+```sh
+python3 -m http.server 8000
+```
+
+Ezután nyisd meg a <http://localhost:8000> címet. Python beépített webszervere elegendő. Az oldal alapértelmezésben az **Izomzat** modult mutatja; a **Csontok** és **Ízületek** modulokban a jegyzetek alapján készült kártyák böngészhetők.
+
+A **Vizsgamenü** az oldalsávból, vagy közvetlenül a <http://localhost:8000/exam.html> címen érhető el. Az `exam.md` kérdéseiből sorsol egy elméleti kérdést és egy gyakorlati feladatot; az egyes csoportok kérdései külön-külön csak a teljes készlet elfogyása után ismétlődnek. A haladás a böngészőben mentődik, az oldalon található újrakezdés gomb törli.
 
 ## Közzététel
 
@@ -12,4 +20,4 @@ A repó gyökere statikus webgyökérként használható, például GitHub Pages
 
 ## Képek
 
-A képek a `assets/` könyvtárban vannak. Néhány, letöltési korlát miatt közvetlen Wikimedia Commons-képként hivatkozott ábra hálózati kapcsolatot igényel; ha nem érhető el, az oldal helyi testtájábrára vált. Az egyes képek forrása és licence az adatlap ↗ jelére kattintva érhető el.
+Az izom-, csont- és ízületkártyák illusztrációi Wikimedia Commons-képek; hálózati kapcsolat szükséges a betöltésükhöz. Minden kártya forráslinkjén (↗) elérhető az eredeti fájloldal, a szerző és a licenc. Ha egy kép nem érhető el, az oldal helyi `assets/skeleton-front.webp` ábrára vált.
