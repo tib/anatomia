@@ -42,7 +42,7 @@
     </div>
     <div class="questions" id="questions" aria-label="Kvízkérdések"></div>
     <div class="bottom-actions"><button id="submit-bottom" type="button" disabled>Kiértékelés</button></div>
-    <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg.</p>
+    <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg. A kérdések ismétlés nélkül fogynak el; az eddigi haladás ezen a böngészőn mentődik.</p>
   </main>
 <script>
 const questionCount = 10;
@@ -51,9 +51,11 @@ const progress = document.querySelector('#progress');
 const submitButtons = [document.querySelector('#submit'), document.querySelector('#submit-bottom')];
 const againButton = document.querySelector('#again');
 const resultPanel = document.querySelector('#result');
+const storageKey = 'anatomia-quiz-progress-v1';
 let bank = [];
 let activeQuestions = [];
 let submitted = false;
+let deck = null;
 
 function shuffle(items) {
   const result = [...items];
@@ -64,8 +66,40 @@ function shuffle(items) {
   return result;
 }
 
+function freshDeck() {
+  return {total:bank.length, remaining:shuffle(bank.map((_, index) => index)), drawn:0};
+}
+
+function validDeck(candidate) {
+  return candidate && candidate.total === bank.length && Array.isArray(candidate.remaining) &&
+    candidate.remaining.every(index => Number.isInteger(index) && index >= 0 && index < bank.length) &&
+    new Set(candidate.remaining).size === candidate.remaining.length && Number.isInteger(candidate.drawn) &&
+    candidate.drawn >= 0 && candidate.remaining.length + candidate.drawn === bank.length;
+}
+
+function saveDeck() {
+  try { localStorage.setItem(storageKey, JSON.stringify(deck)); } catch (_) { /* A kvíz ebben a lapfülben tovább használható. */ }
+}
+
+function nextQuestionSet() {
+  const selected = [];
+  let deferred = [];
+  while (selected.length < questionCount) {
+    if (!deck.remaining.length) {
+      deck = freshDeck();
+      deck.remaining = shuffle(bank.map((_, index) => index).filter(index => !selected.includes(index)));
+      deferred = selected.slice();
+    }
+    selected.push(deck.remaining.pop());
+    deck.drawn++;
+  }
+  if (deferred.length) deck.remaining.push(...shuffle(deferred));
+  saveDeck();
+  return selected.map(index => bank[index]);
+}
+
 function renderQuiz() {
-  activeQuestions = shuffle(bank).slice(0, questionCount).map(question => ({
+  activeQuestions = nextQuestionSet().map(question => ({
     ...question,
     answers: shuffle(question.answers)
   }));
@@ -116,7 +150,8 @@ function renderQuiz() {
 
 function updateProgress() {
   const answered = questionContainer.querySelectorAll('input[type="radio"]:checked').length;
-  progress.textContent = submitted ? 'A kvíz kiértékelve.' : `${answered} / ${questionCount} kérdés megválaszolva`;
+  const answeredText = submitted ? 'A kvíz kiértékelve' : `${answered} / ${questionCount} kérdés megválaszolva`;
+  progress.textContent = `${answeredText} · ${deck.remaining.length} / ${bank.length} kérdés maradt az ismétlésig`;
   submitButtons.forEach(button => { button.disabled = answered !== questionCount || submitted; });
 }
 
@@ -165,6 +200,10 @@ fetch('data/quiz.json').then(response => {
     throw new Error('Hibás kvízkérdés-adatok');
   }
   bank = data;
+  try {
+    const savedDeck = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    deck = validDeck(savedDeck) ? savedDeck : freshDeck();
+  } catch (_) { deck = freshDeck(); }
   renderQuiz();
 }).catch(error => {
   console.error('A kvízkérdések betöltése sikertelen:', error);
