@@ -18,6 +18,7 @@
     button{min-height:48px;padding:10px 18px;border:0;border-radius:12px;background:var(--green);color:#fffef2;font:inherit;font-weight:750;cursor:pointer;box-shadow:0 7px 20px #193d2a20;transition:transform .15s,background .15s}button:hover:not(:disabled){background:#1e583e;transform:translateY(-1px)}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid #a1bc50;outline-offset:3px}.secondary{background:transparent;color:var(--green);box-shadow:none;border:1px solid #cdd8ce}.secondary:hover:not(:disabled){background:#e8eee5;color:var(--green)}
     .questions{display:grid;gap:14px}.question-card{padding:22px 24px;border:1px solid var(--line);border-radius:17px;background:var(--card);box-shadow:var(--shadow)}.question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.number{color:#52765f;font-size:.76rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase}.category{padding:4px 9px;border-radius:20px;background:#edf2e8;color:#738078;font-size:.74rem}.question-card h2{margin:0 0 16px;font-size:1.2rem;line-height:1.45;letter-spacing:-.015em}.answers{display:grid;gap:8px;border:0;margin:0;padding:0}.answer{position:relative;display:flex;align-items:flex-start;gap:11px;padding:11px 13px;border:1px solid #e6e9e1;border-radius:11px;background:#fff;color:#43554a;cursor:pointer;transition:border-color .15s,background .15s}.answer:hover{border-color:#a6bba9;background:#f8faf5}.answer input{margin:5px 0 0;accent-color:var(--green);flex:0 0 auto}.answer.selected{border-color:#6e9a7a;background:#f1f7ed}.answer.is-correct{border-color:#91b281;background:var(--good-bg);color:#31573b}.answer.is-wrong{border-color:#d7968e;background:var(--red-bg);color:#853630}.answer input:disabled{cursor:default}.feedback{display:none;margin:13px 0 0;padding:10px 12px;border-radius:9px;font-size:.91rem}.question-card.correct .feedback{display:block;background:var(--good-bg);color:#31573b}.question-card.incorrect .feedback{display:block;background:var(--red-bg);color:#853630}
     .result{display:none;margin:0 0 18px;padding:21px 24px;border:1px solid #dfe5da;border-radius:16px;background:#fffefa;box-shadow:var(--shadow)}.result.visible{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.result h2{margin:0;font-size:1.45rem;letter-spacing:-.03em}.result p{margin:4px 0 0;color:#63736a}.score{color:var(--green);font-size:2rem;font-weight:850;letter-spacing:-.05em;white-space:nowrap}.note{margin-top:24px;padding:13px 16px;border-left:3px solid #c4d8a2;background:#e9eee5;color:#637168;font-size:.9rem}.load-error{padding:18px;border-radius:12px;background:var(--red-bg);color:#853630}
+    .bottom-actions{display:flex;justify-content:flex-end;margin-top:18px}
     @media(max-width:640px){.page{width:min(100% - 28px,920px);padding-top:16px}.topbar{align-items:flex-start}.back-link{font-size:.9rem}.intro{padding:32px 0 20px}.toolbar{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions button{flex:1}.question-card{padding:18px 16px}.question-card h2{font-size:1.08rem}.answer{padding:10px}.result.visible{align-items:flex-start}.score{font-size:1.65rem}}
   </style>
 </head>
@@ -40,13 +41,14 @@
       <div class="actions"><button id="submit" type="button" disabled>Kiértékelés</button><button id="again" class="secondary" type="button" hidden>Új 10 kérdés</button></div>
     </div>
     <div class="questions" id="questions" aria-label="Kvízkérdések"></div>
+    <div class="bottom-actions"><button id="submit-bottom" type="button" disabled>Kiértékelés</button></div>
     <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg.</p>
   </main>
 <script>
 const questionCount = 10;
 const questionContainer = document.querySelector('#questions');
 const progress = document.querySelector('#progress');
-const submitButton = document.querySelector('#submit');
+const submitButtons = [document.querySelector('#submit'), document.querySelector('#submit-bottom')];
 const againButton = document.querySelector('#again');
 const resultPanel = document.querySelector('#result');
 let bank = [];
@@ -70,8 +72,7 @@ function renderQuiz() {
   submitted = false;
   resultPanel.classList.remove('visible');
   againButton.hidden = true;
-  submitButton.hidden = false;
-  submitButton.disabled = true;
+  submitButtons.forEach(button => { button.hidden = false; button.disabled = true; });
   questionContainer.replaceChildren();
 
   activeQuestions.forEach((question, questionIndex) => {
@@ -116,10 +117,10 @@ function renderQuiz() {
 function updateProgress() {
   const answered = questionContainer.querySelectorAll('input[type="radio"]:checked').length;
   progress.textContent = submitted ? 'A kvíz kiértékelve.' : `${answered} / ${questionCount} kérdés megválaszolva`;
-  submitButton.disabled = answered !== questionCount || submitted;
+  submitButtons.forEach(button => { button.disabled = answered !== questionCount || submitted; });
 }
 
-submitButton.addEventListener('click', () => {
+function submitQuiz() {
   if (submitted) return;
   let score = 0;
   const cards = [...questionContainer.querySelectorAll('.question-card')];
@@ -146,11 +147,13 @@ submitButton.addEventListener('click', () => {
   document.querySelector('#result-copy').textContent = `Ebből a körből ${score} kérdést válaszoltál meg helyesen.`;
   document.querySelector('#score').textContent = `${score} / ${questionCount}`;
   resultPanel.classList.add('visible');
-  submitButton.hidden = true;
+  submitButtons.forEach(button => { button.hidden = true; });
   againButton.hidden = false;
   updateProgress();
   resultPanel.scrollIntoView({behavior:'smooth', block:'start'});
-});
+}
+
+submitButtons.forEach(button => button.addEventListener('click', submitQuiz));
 
 againButton.addEventListener('click', renderQuiz);
 
