@@ -42,7 +42,7 @@
     </div>
     <div class="questions" id="questions" aria-label="Kvízkérdések"></div>
     <div class="bottom-actions"><button id="submit-bottom" type="button" disabled>Kiértékelés</button></div>
-    <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg. A kérdések ismétlés nélkül fogynak el; az eddigi haladás ezen a böngészőn mentődik.</p>
+    <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg. Egy megnyitás alatt a kérdések ismétlés nélkül fogynak el; frissítéskor új sorsolás indul a teljes készletből.</p>
   </main>
 <script>
 const questionCount = 10;
@@ -51,7 +51,6 @@ const progress = document.querySelector('#progress');
 const submitButtons = [document.querySelector('#submit'), document.querySelector('#submit-bottom')];
 const againButton = document.querySelector('#again');
 const resultPanel = document.querySelector('#result');
-const storageKey = 'anatomia-quiz-progress-v1';
 let bank = [];
 let activeQuestions = [];
 let submitted = false;
@@ -70,17 +69,6 @@ function freshDeck() {
   return {total:bank.length, remaining:shuffle(bank.map((_, index) => index)), drawn:0};
 }
 
-function validDeck(candidate) {
-  return candidate && candidate.total === bank.length && Array.isArray(candidate.remaining) &&
-    candidate.remaining.every(index => Number.isInteger(index) && index >= 0 && index < bank.length) &&
-    new Set(candidate.remaining).size === candidate.remaining.length && Number.isInteger(candidate.drawn) &&
-    candidate.drawn >= 0 && candidate.remaining.length + candidate.drawn === bank.length;
-}
-
-function saveDeck() {
-  try { localStorage.setItem(storageKey, JSON.stringify(deck)); } catch (_) { /* A kvíz ebben a lapfülben tovább használható. */ }
-}
-
 function nextQuestionSet() {
   const selected = [];
   let deferred = [];
@@ -94,8 +82,17 @@ function nextQuestionSet() {
     deck.drawn++;
   }
   if (deferred.length) deck.remaining.push(...shuffle(deferred));
-  saveDeck();
   return selected.map(index => bank[index]);
+}
+
+function uniqueQuestions(questions) {
+  const byPrompt = new Map();
+  for (const question of questions) {
+    const key = question.question.normalize('NFKC').replace(/\s+/g, ' ').trim().toLocaleLowerCase('hu');
+    byPrompt.delete(key);
+    byPrompt.set(key, question);
+  }
+  return [...byPrompt.values()];
 }
 
 function renderQuiz() {
@@ -199,11 +196,8 @@ fetch('data/quiz.json').then(response => {
   if (!Array.isArray(data) || data.length < questionCount || data.some(question => !Array.isArray(question.answers) || question.answers.filter(answer => answer.correct).length !== 1)) {
     throw new Error('Hibás kvízkérdés-adatok');
   }
-  bank = data;
-  try {
-    const savedDeck = JSON.parse(localStorage.getItem(storageKey) || 'null');
-    deck = validDeck(savedDeck) ? savedDeck : freshDeck();
-  } catch (_) { deck = freshDeck(); }
+  bank = uniqueQuestions(data);
+  deck = freshDeck();
   renderQuiz();
 }).catch(error => {
   console.error('A kvízkérdések betöltése sikertelen:', error);
