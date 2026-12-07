@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f1f2ec">
+  <title>Gyakorló kvíz — Anatómia</title>
+  <style>
+    :root{--ink:#15291f;--muted:#708078;--paper:#f1f2ec;--card:#fffefa;--green:#27684d;--lime:#d8ed72;--line:#e5e9df;--shadow:0 12px 40px #12271b0d;--red:#a83c36;--red-bg:#fff0ed;--good-bg:#edf5e9}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:var(--paper);color:var(--ink);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    .page{width:min(920px,100% - 40px);margin:0 auto;padding:26px 0 64px}
+    .topbar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:11px;color:var(--ink);text-decoration:none}.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--green);color:var(--lime);font-size:24px}.brand strong{display:block;font-size:.95rem;letter-spacing:.04em}.brand small{color:var(--muted);font-size:.8rem}
+    .back-link{color:var(--green);font-weight:700;text-decoration:none}.back-link:hover{text-decoration:underline}
+    .intro{padding:42px 0 25px}.eyebrow{color:#8a968e;font-size:.76rem;letter-spacing:.16em;font-weight:800;text-transform:uppercase}h1{margin:8px 0 12px;font-size:clamp(2.6rem,8vw,4.7rem);line-height:1;letter-spacing:-.065em}h1 em{color:var(--green);font-style:normal}.intro p{max-width:660px;margin:0;color:#63736a;font-size:1.05rem}
+    .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 18px}.progress{color:#718078;font-size:.92rem}.actions{display:flex;gap:10px;flex-wrap:wrap}
+    button{min-height:48px;padding:10px 18px;border:0;border-radius:12px;background:var(--green);color:#fffef2;font:inherit;font-weight:750;cursor:pointer;box-shadow:0 7px 20px #193d2a20;transition:transform .15s,background .15s}button:hover:not(:disabled){background:#1e583e;transform:translateY(-1px)}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid #a1bc50;outline-offset:3px}.secondary{background:transparent;color:var(--green);box-shadow:none;border:1px solid #cdd8ce}.secondary:hover:not(:disabled){background:#e8eee5;color:var(--green)}
+    .questions{display:grid;gap:14px}.question-card{padding:22px 24px;border:1px solid var(--line);border-radius:17px;background:var(--card);box-shadow:var(--shadow)}.question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}.number{color:#52765f;font-size:.76rem;letter-spacing:.12em;font-weight:800;text-transform:uppercase}.category{padding:4px 9px;border-radius:20px;background:#edf2e8;color:#738078;font-size:.74rem}.question-card h2{margin:0 0 16px;font-size:1.2rem;line-height:1.45;letter-spacing:-.015em}.answers{display:grid;gap:8px;border:0;margin:0;padding:0}.answer{position:relative;display:flex;align-items:flex-start;gap:11px;padding:11px 13px;border:1px solid #e6e9e1;border-radius:11px;background:#fff;color:#43554a;cursor:pointer;transition:border-color .15s,background .15s}.answer:hover{border-color:#a6bba9;background:#f8faf5}.answer input{margin:5px 0 0;accent-color:var(--green);flex:0 0 auto}.answer.selected{border-color:#6e9a7a;background:#f1f7ed}.answer.is-correct{border-color:#91b281;background:var(--good-bg);color:#31573b}.answer.is-wrong{border-color:#d7968e;background:var(--red-bg);color:#853630}.answer input:disabled{cursor:default}.feedback{display:none;margin:13px 0 0;padding:10px 12px;border-radius:9px;font-size:.91rem}.question-card.correct .feedback{display:block;background:var(--good-bg);color:#31573b}.question-card.incorrect .feedback{display:block;background:var(--red-bg);color:#853630}
+    .result{display:none;margin:0 0 18px;padding:21px 24px;border:1px solid #dfe5da;border-radius:16px;background:#fffefa;box-shadow:var(--shadow)}.result.visible{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}.result h2{margin:0;font-size:1.45rem;letter-spacing:-.03em}.result p{margin:4px 0 0;color:#63736a}.score{color:var(--green);font-size:2rem;font-weight:850;letter-spacing:-.05em;white-space:nowrap}.note{margin-top:24px;padding:13px 16px;border-left:3px solid #c4d8a2;background:#e9eee5;color:#637168;font-size:.9rem}.load-error{padding:18px;border-radius:12px;background:var(--red-bg);color:#853630}
+    @media(max-width:640px){.page{width:min(100% - 28px,920px);padding-top:16px}.topbar{align-items:flex-start}.back-link{font-size:.9rem}.intro{padding:32px 0 20px}.toolbar{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions button{flex:1}.question-card{padding:18px 16px}.question-card h2{font-size:1.08rem}.answer{padding:10px}.result.visible{align-items:flex-start}.score{font-size:1.65rem}}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✳</span><span><strong>ANATÓMIA</strong><small>tanulói nézet</small></span></a>
+      <a class="back-link" href="index.html">← Vissza az atlaszhoz</a>
+    </div>
+    <header class="intro">
+      <div class="eyebrow">GYAKORLÁS · VÉLETLENSZERŰ KÉRDÉSEK</div>
+      <h1>10 kérdés.<br><em>Mutasd, mit tudsz.</em></h1>
+      <p>A jegyzet kérdéseiből sorsoltunk neked tízet. Válassz minden kérdésnél egy választ, majd küldd be a kvízt a kiértékeléshez.</p>
+    </header>
+    <section class="result" id="result" aria-live="polite" aria-label="Kvíz eredménye">
+      <div><h2 id="result-title">Eredmény</h2><p id="result-copy"></p></div><div class="score" id="score"></div>
+    </section>
+    <div class="toolbar">
+      <span class="progress" id="progress" aria-live="polite">A kérdések betöltése…</span>
+      <div class="actions"><button id="submit" type="button" disabled>Kiértékelés</button><button id="again" class="secondary" type="button" hidden>Új 10 kérdés</button></div>
+    </div>
+    <div class="questions" id="questions" aria-label="Kvízkérdések"></div>
+    <p class="note">A helyes válaszok a kitöltés lezárása után jelennek meg.</p>
+  </main>
+<script>
+const questionCount = 10;
+const questionContainer = document.querySelector('#questions');
+const progress = document.querySelector('#progress');
+const submitButton = document.querySelector('#submit');
+const againButton = document.querySelector('#again');
+const resultPanel = document.querySelector('#result');
+let bank = [];
+let activeQuestions = [];
+let submitted = false;
+
+function shuffle(items) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
+
+function renderQuiz() {
+  activeQuestions = shuffle(bank).slice(0, questionCount).map(question => ({
+    ...question,
+    answers: shuffle(question.answers)
+  }));
+  submitted = false;
+  resultPanel.classList.remove('visible');
+  againButton.hidden = true;
+  submitButton.hidden = false;
+  submitButton.disabled = true;
+  questionContainer.replaceChildren();
+
+  activeQuestions.forEach((question, questionIndex) => {
+    const card = document.createElement('article');
+    card.className = 'question-card';
+    const top = document.createElement('div');
+    top.className = 'question-top';
+    const number = document.createElement('span');
+    number.className = 'number';
+    number.textContent = `Kérdés ${questionIndex + 1}`;
+    const category = document.createElement('span');
+    category.className = 'category';
+    category.textContent = question.category;
+    top.append(number, category);
+    const title = document.createElement('h2');
+    title.id = `question-${questionIndex}`;
+    title.textContent = question.question;
+    const answers = document.createElement('fieldset');
+    answers.className = 'answers';
+    answers.setAttribute('aria-labelledby', title.id);
+    question.answers.forEach((answer, answerIndex) => {
+      const label = document.createElement('label');
+      label.className = 'answer';
+      const input = document.createElement('input');
+      input.type = 'radio';
+      input.name = `question-${questionIndex}`;
+      input.value = String(answerIndex);
+      input.addEventListener('change', updateProgress);
+      const text = document.createElement('span');
+      text.textContent = answer.text;
+      label.append(input, text);
+      answers.append(label);
+    });
+    const feedback = document.createElement('p');
+    feedback.className = 'feedback';
+    card.append(top, title, answers, feedback);
+    questionContainer.append(card);
+  });
+  updateProgress();
+}
+
+function updateProgress() {
+  const answered = questionContainer.querySelectorAll('input[type="radio"]:checked').length;
+  progress.textContent = submitted ? 'A kvíz kiértékelve.' : `${answered} / ${questionCount} kérdés megválaszolva`;
+  submitButton.disabled = answered !== questionCount || submitted;
+}
+
+submitButton.addEventListener('click', () => {
+  if (submitted) return;
+  let score = 0;
+  const cards = [...questionContainer.querySelectorAll('.question-card')];
+  activeQuestions.forEach((question, questionIndex) => {
+    const card = cards[questionIndex];
+    const selected = Number(card.querySelector('input:checked').value);
+    const correctIndex = question.answers.findIndex(answer => answer.correct);
+    const isCorrect = selected === correctIndex;
+    if (isCorrect) score++;
+    card.classList.add(isCorrect ? 'correct' : 'incorrect');
+    card.querySelectorAll('.answer').forEach((label, answerIndex) => {
+      const input = label.querySelector('input');
+      input.disabled = true;
+      if (answerIndex === selected) label.classList.add('selected');
+      if (answerIndex === correctIndex) label.classList.add('is-correct');
+      else if (answerIndex === selected) label.classList.add('is-wrong');
+    });
+    card.querySelector('.feedback').textContent = isCorrect
+      ? 'Helyes válasz.'
+      : `Nem ez a helyes válasz. Helyes válasz: ${question.answers[correctIndex].text}`;
+  });
+  submitted = true;
+  document.querySelector('#result-title').textContent = score >= 7 ? 'Szép munka!' : 'Kvíz vége';
+  document.querySelector('#result-copy').textContent = `Ebből a körből ${score} kérdést válaszoltál meg helyesen.`;
+  document.querySelector('#score').textContent = `${score} / ${questionCount}`;
+  resultPanel.classList.add('visible');
+  submitButton.hidden = true;
+  againButton.hidden = false;
+  updateProgress();
+  resultPanel.scrollIntoView({behavior:'smooth', block:'start'});
+});
+
+againButton.addEventListener('click', renderQuiz);
+
+fetch('data/quiz.json').then(response => {
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.json();
+}).then(data => {
+  if (!Array.isArray(data) || data.length < questionCount || data.some(question => !Array.isArray(question.answers) || question.answers.filter(answer => answer.correct).length !== 1)) {
+    throw new Error('Hibás kvízkérdés-adatok');
+  }
+  bank = data;
+  renderQuiz();
+}).catch(error => {
+  console.error('A kvízkérdések betöltése sikertelen:', error);
+  progress.textContent = 'A kvíz kérdései nem tölthetők be.';
+  questionContainer.innerHTML = '<p class="load-error">Ellenőrizd, hogy az oldalt webszerverről nyitottad-e meg.</p>';
+});
+</script>
+</body>
+</html>

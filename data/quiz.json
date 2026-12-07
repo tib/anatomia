@@ -1,0 +1,986 @@
+[
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Melyik a helyes válasz?",
+    "answers": [
+      {
+        "text": "Koronális sík a homlokkal párhuzamos, a sagittalis a mellkas irányába néz, a horizontális a vízszintes.",
+        "correct": true
+      },
+      {
+        "text": "Koronális sík a talpakkal párhuzamos, a sagittalis a mellkas irányába néz, a horizontális a vízszintes.",
+        "correct": false
+      },
+      {
+        "text": "Koronális sík a homlokkal párhuzamos, a sagittalis a mellkas irányába néz, a horizontális a függőleges.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Mit jelent a POSTERIOR?",
+    "answers": [
+      {
+        "text": "Az anatómiai irányok közül az „elülső”.",
+        "correct": false
+      },
+      {
+        "text": "Az anatómiai irányok közül a „hátulsó”.",
+        "correct": true
+      },
+      {
+        "text": "A combcsont egy része.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Hol található harántcsíkolt izomszövet?",
+    "answers": [
+      {
+        "text": "A szívben.",
+        "correct": false
+      },
+      {
+        "text": "Az aktív mozgásrendszerben.",
+        "correct": true
+      },
+      {
+        "text": "Csontokban.",
+        "correct": false
+      },
+      {
+        "text": "A hűtőben.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Milyen csont a lapocka?",
+    "answers": [
+      {
+        "text": "Hosszú csöves.",
+        "correct": false
+      },
+      {
+        "text": "Rövid.",
+        "correct": false
+      },
+      {
+        "text": "Lapos.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Milyen ízület a térd?",
+    "answers": [
+      {
+        "text": "Egytengelyű.",
+        "correct": true
+      },
+      {
+        "text": "Korlátozott.",
+        "correct": false
+      },
+      {
+        "text": "Szabad.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Az ízület felépítése",
+    "answers": [
+      {
+        "text": "Fej, vápa, porc, rés, folyadék, tok, izom.",
+        "correct": false
+      },
+      {
+        "text": "Fej, vápa, porc, rés, folyadék, tok, szalag.",
+        "correct": true
+      },
+      {
+        "text": "Fej, vápa, porc, rés, folyadék, tok.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Mi a flexió–extenzió?",
+    "answers": [
+      {
+        "text": "Körzés.",
+        "correct": false
+      },
+      {
+        "text": "Hajlítás–feszítés.",
+        "correct": true
+      },
+      {
+        "text": "Közelítés–távolítás.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Mi az izometriás izommunka?",
+    "answers": [
+      {
+        "text": "Tartom a súlyzót egy helyben.",
+        "correct": true
+      },
+      {
+        "text": "Emeltem a súlyt a gravitáció ellenében.",
+        "correct": false
+      },
+      {
+        "text": "Süllyesztem a súlyt, a gravitáció segít benne.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "A fázisos izmok (válaszd ki a megfelelőt)",
+    "answers": [
+      {
+        "text": "Trapéz középső része, mellizmok, széles hátizom, vállizmok, tricepsz, gerincfeszítők középső része, hasizmok, farizmok, combfeszítők külső része, lábszárfeszítők.",
+        "correct": false
+      },
+      {
+        "text": "Trapéz középső része, rombusz, széles hátizom, vállizmok, tricepsz, gerincfeszítők középső része, hasizmok, farizmok, combfeszítők külső része, lábszárfeszítők.",
+        "correct": true
+      },
+      {
+        "text": "Trapéz középső része, rombusz, széles hátizom, vállizmok, tricepsz, gerincfeszítők középső része, hasizmok, farizmok, combhajlítók, lábszárfeszítők.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Mi jellemzi a vörös izomrostokat?",
+    "answers": [
+      {
+        "text": "Gyors reakció, hosszantartó munkavégzésre alkalmasak, nagyobb részben aerob folyamatokkal nyerik az energiát.",
+        "correct": false
+      },
+      {
+        "text": "Lassabb reakció, hosszantartó munkavégzésre alkalmasak, nagyobb részben aerob folyamatokkal nyerik az energiát.",
+        "correct": true
+      },
+      {
+        "text": "Lassabb reakció, hosszantartó munkavégzésre alkalmasak, nagyobb részben anaerob folyamatokkal nyerik az energiát.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Alapfogalmak és izmok",
+    "question": "Mit jelent a reciprok gátlás?",
+    "answers": [
+      {
+        "text": "Az agonista izom összehúzódásakor az antagonista is megfeszül.",
+        "correct": false
+      },
+      {
+        "text": "Az agonista izom ellazulásakor az antagonista ellazul.",
+        "correct": false
+      },
+      {
+        "text": "Az agonista izom összehúzódásakor az antagonista ellazul.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Mit jelent a lordosis?",
+    "answers": [
+      {
+        "text": "Domborítás a gerincben a sagittális síkon.",
+        "correct": false
+      },
+      {
+        "text": "Homorítás a gerincben a sagittális síkon.",
+        "correct": true
+      },
+      {
+        "text": "Homorítás a gerincben a koronális síkon.",
+        "correct": false
+      },
+      {
+        "text": "Valami középkori lovag lehet.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "A gerinc elsődleges görbületei:",
+    "answers": [
+      {
+        "text": "Háti kifózis, keresztcsonti kifózis.",
+        "correct": true
+      },
+      {
+        "text": "Háti kifózis, ágyéki lordosis.",
+        "correct": false
+      },
+      {
+        "text": "Nyaki és ágyéki lordosis.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "A csigolyatestek méretei fentről lefelé:",
+    "answers": [
+      {
+        "text": "Csökkennek.",
+        "correct": false
+      },
+      {
+        "text": "Egyforma minden csigolya.",
+        "correct": false
+      },
+      {
+        "text": "Növekednek.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "A csigolya felépítése:",
+    "answers": [
+      {
+        "text": "Csigolya test, -ív, -lyuk, harántnyúlvány, porckorong, ízületi nyúlvány.",
+        "correct": false
+      },
+      {
+        "text": "Csigolya test, -ív, -lyuk, harántnyúlvány, tövisnyúlvány, ízületi nyúlvány.",
+        "correct": true
+      },
+      {
+        "text": "Csigolya test, -ív, -lyuk, harántnyúlvány, ízületi nyúlvány.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Mire való a porckorong?",
+    "answers": [
+      {
+        "text": "Mozgatja a csigolyákat.",
+        "correct": false
+      },
+      {
+        "text": "Segíti az emésztést.",
+        "correct": false
+      },
+      {
+        "text": "Rugalmas lengéscsillapítás és terheléselosztás.",
+        "correct": true
+      },
+      {
+        "text": "Flexió és berotáció a combcsontban.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Milyen mozgást hoz létre az erector spinae izomcsoport a gerincben?",
+    "answers": [
+      {
+        "text": "Flexió.",
+        "correct": false
+      },
+      {
+        "text": "Extenzió.",
+        "correct": true
+      },
+      {
+        "text": "Laterálflexió.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Hány darab csigolyából áll a nyaki szakasz?",
+    "answers": [
+      {
+        "text": "7.",
+        "correct": true
+      },
+      {
+        "text": "5.",
+        "correct": false
+      },
+      {
+        "text": "12.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "A SCOM (fejbiccentő izom) milyen mozgást hoz létre, egyoldali működése esetén?",
+    "answers": [
+      {
+        "text": "Azonos oldali laterálflexió, flexió, azonos oldali rotáció.",
+        "correct": false
+      },
+      {
+        "text": "Azonos oldali laterálflexió, flexió, ellenoldali rotáció.",
+        "correct": true
+      },
+      {
+        "text": "Azonos oldali laterálflexió, extenzió, ellenoldali rotáció.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Mi korlátozza a háti gerinc mozgását?",
+    "answers": [
+      {
+        "text": "Bordakosár és a tövisnyúlványok.",
+        "correct": true
+      },
+      {
+        "text": "A tövisnyúlványok.",
+        "correct": false
+      },
+      {
+        "text": "Amikor teleeszed magad.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Milyen mozgásra alkalmas legfőképpen az ágyéki gerinc?",
+    "answers": [
+      {
+        "text": "Laterálflexió és rotáció.",
+        "correct": false
+      },
+      {
+        "text": "Rotáció.",
+        "correct": false
+      },
+      {
+        "text": "Flexió, extenzió.",
+        "correct": true
+      },
+      {
+        "text": "Abdukció.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Melyik szakaszon alakul ki leggyakrabban porckorongsérv?",
+    "answers": [
+      {
+        "text": "Balaton–Székesfehérvár buszjárat.",
+        "correct": false
+      },
+      {
+        "text": "Ágyéki és nyaki.",
+        "correct": true
+      },
+      {
+        "text": "Háti szakaszon.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Gerinc",
+    "question": "Milyen mozgást nem „szeret” az egyoldali porckorongsérv?",
+    "answers": [
+      {
+        "text": "Flexió és ellenoldali rotáció.",
+        "correct": true
+      },
+      {
+        "text": "Extenzió.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Milyen csontokból áll a medenceöv?",
+    "answers": [
+      {
+        "text": "Medence- és keresztcsont.",
+        "correct": true
+      },
+      {
+        "text": "Medence- és combcsont.",
+        "correct": false
+      },
+      {
+        "text": "Medence-, kereszt- és combcsont.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "A medencecsont részei:",
+    "answers": [
+      {
+        "text": "Ülőcsont, keresztcsont, szeméremcsont, csípőcsont.",
+        "correct": false
+      },
+      {
+        "text": "Ülőcsont, szeméremcsont.",
+        "correct": false
+      },
+      {
+        "text": "Ülőcsont, szeméremcsont, csípőcsont.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Milyen ízület az SI?",
+    "answers": [
+      {
+        "text": "Forgó.",
+        "correct": false
+      },
+      {
+        "text": "Csapó.",
+        "correct": false
+      },
+      {
+        "text": "Feszes.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Mi a szerepe a labrumnak?",
+    "answers": [
+      {
+        "text": "Segít az ízület lezárásában és hozzájárul combfej helyén tartásához.",
+        "correct": true
+      },
+      {
+        "text": "Akadályozza a csípő mozgását.",
+        "correct": false
+      },
+      {
+        "text": "Fékezi az extenziós mozgást a csípőben.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Milyen mozgást végez rögzített törzs esetén a csípőhorpasz?",
+    "answers": [
+      {
+        "text": "Abdukció.",
+        "correct": false
+      },
+      {
+        "text": "Flexió és kirotáció a combcsontban.",
+        "correct": true
+      },
+      {
+        "text": "Extenzió és abdukció.",
+        "correct": false
+      },
+      {
+        "text": "Flexió és berotáció a combcsontban.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Az egyenes combizom:",
+    "answers": [
+      {
+        "text": "Csípő flexor és térd extensor.",
+        "correct": true
+      },
+      {
+        "text": "Csípő extensor és térd abductor.",
+        "correct": false
+      },
+      {
+        "text": "Csípő közelítő.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "A középső farizom szerepe:",
+    "answers": [
+      {
+        "text": "Combcsont közelítő izom.",
+        "correct": false
+      },
+      {
+        "text": "Járásnál testsúly-kiegyenlítő szerepe van.",
+        "correct": true
+      },
+      {
+        "text": "Csípő flexor.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "A hamstring csoport részei:",
+    "answers": [
+      {
+        "text": "Kétfejű combizom és a farizmok.",
+        "correct": false
+      },
+      {
+        "text": "Félig inas-, félig hártyás-, egyenes combizom.",
+        "correct": false
+      },
+      {
+        "text": "Félig inas-, félig hártyás-, kétfejű combizom.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Mikor kell nyújtani a horpaszizmot?",
+    "answers": [
+      {
+        "text": "Amikor szükség van rá.",
+        "correct": true
+      },
+      {
+        "text": "Ha túlnyújtott állapotban van.",
+        "correct": false
+      },
+      {
+        "text": "Sok felfelé néző kutya után.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Melyik ászanában NEM nyúlik a horpasz?",
+    "answers": [
+      {
+        "text": "Lovagló póz.",
+        "correct": false
+      },
+      {
+        "text": "Sarokülés.",
+        "correct": true
+      },
+      {
+        "text": "Hősi póz I.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Mit kell csinálni a vaskos izmokkal?",
+    "answers": [
+      {
+        "text": "Általában nyújtani.",
+        "correct": false
+      },
+      {
+        "text": "Erősíteni és nyújtani.",
+        "correct": true
+      },
+      {
+        "text": "Nem szükséges velük foglalkozni.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Csípő és alsó végtag",
+    "question": "Mire figyelj jóga közben?",
+    "answers": [
+      {
+        "text": "A szomszéd gyakorlóra.",
+        "correct": false
+      },
+      {
+        "text": "Az utcán történő eseményekre.",
+        "correct": false
+      },
+      {
+        "text": "Magadra.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Milyen ízület a térd?",
+    "answers": [
+      {
+        "text": "Szabad ízület.",
+        "correct": false
+      },
+      {
+        "text": "Csuklóízület.",
+        "correct": true
+      },
+      {
+        "text": "Gömbízület.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Mire jó a patella (térdkalács)?",
+    "answers": [
+      {
+        "text": "A patella húzóerejét segíti, hogy könnyen mozduljon a láb.",
+        "correct": true
+      },
+      {
+        "text": "Alátámasztást ad a térdelőtámaszban.",
+        "correct": false
+      },
+      {
+        "text": "A combhajlítók kiegészítő csontja.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Hány darab meniszkuszgyűrű van a térdben?",
+    "answers": [
+      {
+        "text": "1.",
+        "correct": false
+      },
+      {
+        "text": "3.",
+        "correct": false
+      },
+      {
+        "text": "2.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "A belső oldalsó szalag milyen erőhatásra feszül meg?",
+    "answers": [
+      {
+        "text": "Belülről érkező hajlítóerő.",
+        "correct": false
+      },
+      {
+        "text": "Kívülről érkező hajlítóerő.",
+        "correct": true
+      },
+      {
+        "text": "Elölről érkező erő.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Hol található a szárkapocscsont (fibula)?",
+    "answers": [
+      {
+        "text": "A térd laterális oldalán.",
+        "correct": true
+      },
+      {
+        "text": "A térd mediális oldalán.",
+        "correct": false
+      },
+      {
+        "text": "A térd hátsó részén.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Az elülső keresztszalag sérülése esetén milyen mozgás lesz laza a térdben?",
+    "answers": [
+      {
+        "text": "A lábszár relatív hátra mozgása a combcsonthoz képest.",
+        "correct": false
+      },
+      {
+        "text": "A lábszár relatív előre mozgása a combcsonthoz képest.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Milyen mozgást végez a térdben a hamstring izomcsoport együttes megfeszülése?",
+    "answers": [
+      {
+        "text": "Extenzió.",
+        "correct": false
+      },
+      {
+        "text": "Flexió.",
+        "correct": true
+      },
+      {
+        "text": "Laterálflexió.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "A hamstring csoport részei:",
+    "answers": [
+      {
+        "text": "Kétfejű combizom és a farizmok.",
+        "correct": false
+      },
+      {
+        "text": "Félig inas-, félig hártyás-, egyenes combizom.",
+        "correct": false
+      },
+      {
+        "text": "Félig inas-, félig hártyás-, kétfejű combizom.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "A combfeszítőknek melyik része hidal át két ízületet?",
+    "answers": [
+      {
+        "text": "Az egyenes combizom.",
+        "correct": true
+      },
+      {
+        "text": "A középső vaskosizom.",
+        "correct": false
+      },
+      {
+        "text": "Félig hártyás izom.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A térd működése",
+    "question": "Melyik pozícióban jöhet létre könnyebben csavarás a térdben?",
+    "answers": [
+      {
+        "text": "Extenzió.",
+        "correct": false
+      },
+      {
+        "text": "Laterálflexió.",
+        "correct": false
+      },
+      {
+        "text": "Flexió.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Milyen csontos képletek alkotják vállövet?",
+    "answers": [
+      {
+        "text": "Lapocka és felkar.",
+        "correct": false
+      },
+      {
+        "text": "Lapocka, kulcscsont és felkar.",
+        "correct": false
+      },
+      {
+        "text": "Lapocka, kulcscsont, szegycsont.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Előreesett válltartás esetén melyik izmot (kat) szükséges nyújtani?",
+    "answers": [
+      {
+        "text": "Rombusz.",
+        "correct": false
+      },
+      {
+        "text": "Kis- és nagy mellizom.",
+        "correct": true
+      },
+      {
+        "text": "Széles hátizom.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Milyen mozgást végez a rombuszizom?",
+    "answers": [
+      {
+        "text": "Lapockát protrakcióba húzza.",
+        "correct": false
+      },
+      {
+        "text": "Felkart forgatja.",
+        "correct": false
+      },
+      {
+        "text": "Lapocka belső élét a gerinchez közel húzza és kicsit emeli.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Milyen kapcsolatban van a trapézizom alsó és felső „függőleges” rostjai?",
+    "answers": [
+      {
+        "text": "Agonista-antagonista.",
+        "correct": true
+      },
+      {
+        "text": "Élettársi.",
+        "correct": false
+      },
+      {
+        "text": "Nem kapcsolódnak egymással.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Milyen csontok alkotják a vállízületet?",
+    "answers": [
+      {
+        "text": "Felkar, lapocka, kulcscsont.",
+        "correct": false
+      },
+      {
+        "text": "Lapocka és kulcscsont.",
+        "correct": false
+      },
+      {
+        "text": "Felkar és lapocka.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "Mi a cirkumdukció a vállban?",
+    "answers": [
+      {
+        "text": "Közelítés a felkarral.",
+        "correct": false
+      },
+      {
+        "text": "A vállöv előremozdítása.",
+        "correct": false
+      },
+      {
+        "text": "Flexió-abdukció-extenzió-addukció mozgások összessége.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "A rotátorköpeny szerepe:",
+    "answers": [
+      {
+        "text": "Segíti a felkar mozgásait és stabilizál.",
+        "correct": true
+      },
+      {
+        "text": "A vállöv mozgását segíti.",
+        "correct": false
+      },
+      {
+        "text": "Eső esetén megvéd az elázástól.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "A rotátorköpeny részei",
+    "answers": [
+      {
+        "text": "Tövis alatti, feletti, kis görgeteg, nagy görgeteg, lapocka alatti izmok.",
+        "correct": false
+      },
+      {
+        "text": "Tövis alatti, feletti, kis görgeteg, nagy görgeteg izmok.",
+        "correct": false
+      },
+      {
+        "text": "Tövis alatti, feletti, kis görgeteg, lapocka alatti izmok.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "A váll anatómiája",
+    "question": "A deltaizom középső rostjainak szerepe",
+    "answers": [
+      {
+        "text": "A felkart abdukcióba hozza.",
+        "correct": true
+      },
+      {
+        "text": "A felkart közelíti a törzshöz.",
+        "correct": false
+      },
+      {
+        "text": "A felkart berotálja.",
+        "correct": false
+      }
+    ]
+  }
+]

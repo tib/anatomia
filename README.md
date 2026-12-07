@@ -14,6 +14,8 @@ Ezután nyisd meg a <http://localhost:8000> címet. Python beépített webszerve
 
 A **Vizsgamenü** az oldalsávból, vagy közvetlenül a <http://localhost:8000/exam.html> címen érhető el. Az `exam.md` kérdéseiből sorsol egy elméleti kérdést és egy gyakorlati feladatot; az egyes csoportok kérdései külön-külön csak a teljes készlet elfogyása után ismétlődnek. A haladás a böngészőben mentődik, az oldalon található újrakezdés gomb törli.
 
+A **10 kérdéses kvíz** az oldalsávból, vagy a <http://localhost:8000/quiz.html> címen érhető el. A `data/quiz.json` a `/Users/tib/Yoga/!hatha/quiz.md` kérdéseit és a félkövérrel jelölt helyes válaszokat tartalmazza; a kvíz véletlenszerűen kiválaszt tíz kérdést, majd beküldés után megmutatja az eredményt és a helyes válaszokat.
+
 ## Közzététel
 
 A repó gyökere statikus webgyökérként használható, például GitHub Pages alatt a `main` ágból és `/ (root)` mappából.
