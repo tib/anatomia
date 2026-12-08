@@ -982,5 +982,185 @@
         "correct": false
       }
     ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Hány db csont alkotja a könyökízületet?",
+    "answers": [
+      {
+        "text": "2.",
+        "correct": false
+      },
+      {
+        "text": "3.",
+        "correct": true
+      },
+      {
+        "text": "4.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Milyen ízületet alkot az orsócsont és a singcsont?",
+    "answers": [
+      {
+        "text": "Gömb.",
+        "correct": false
+      },
+      {
+        "text": "Csukló.",
+        "correct": false
+      },
+      {
+        "text": "Kerék.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Milyen izmok végzik az extenziót a könyökízületben?",
+    "answers": [
+      {
+        "text": "Bicepsz és karizom.",
+        "correct": false
+      },
+      {
+        "text": "Tricepsz izomcsoport.",
+        "correct": true
+      },
+      {
+        "text": "Alkarizmok.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Milyen alakú ízület a csukló?",
+    "answers": [
+      {
+        "text": "Gömb.",
+        "correct": false
+      },
+      {
+        "text": "Tojás.",
+        "correct": true
+      },
+      {
+        "text": "Henger.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Gyakorlóds sokat ír gépen és kattintgatsz egérrel. Milyen gyakorlatot végeztetnél vele?",
+    "answers": [
+      {
+        "text": "Extenzorok nyújtása.",
+        "correct": false
+      },
+      {
+        "text": "Flexorok nyújtása.",
+        "correct": true
+      },
+      {
+        "text": "Bicepsz erősítés.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Könyök és csukló",
+    "question": "Kartámaszos gyakorlatokban fáj a csuklód. Mit teszel ilyenkor?",
+    "answers": [
+      {
+        "text": "Még jobban hátrafeszítem a csuklót, hogy jobban fájjon.",
+        "correct": false
+      },
+      {
+        "text": "Alátámasztom a tenyerem a tövénél, pokróccal, vagy félbehajtott matraccal.",
+        "correct": true
+      },
+      {
+        "text": "Megerősítem az alkar izmait.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Boka és lábfej",
+    "question": "Hány darab ugróízületünk van a bokában?",
+    "answers": [
+      {
+        "text": "3.",
+        "correct": false
+      },
+      {
+        "text": "4.",
+        "correct": false
+      },
+      {
+        "text": "2.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Boka és lábfej",
+    "question": "Milyen mozgást végez a felső ugróízület?",
+    "answers": [
+      {
+        "text": "Flexió és extenzió.",
+        "correct": true
+      },
+      {
+        "text": "Rotáció és laterálflexió.",
+        "correct": false
+      },
+      {
+        "text": "Cirkumdukció és laterálflexió.",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "category": "Boka és lábfej",
+    "question": "Melyik a helyes?",
+    "answers": [
+      {
+        "text": "A talpon 2 darab boltozat van. A hosszanti- és a harántboltozat.",
+        "correct": false
+      },
+      {
+        "text": "Nincs boltozat a talpon, teljesen egyenes.",
+        "correct": false
+      },
+      {
+        "text": "A talpon 3 darab boltozat van. Laterális és mediális hosszanti-, és a haránt.",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "category": "Boka és lábfej",
+    "question": "Melyik a helyes?",
+    "answers": [
+      {
+        "text": "Az alsó ugróízület pronációt és szupinációt végez, a felső pedig rotációt.",
+        "correct": false
+      },
+      {
+        "text": "Az alsó ugróízület inverziót és everziót végez, a felső pedig flexiót.",
+        "correct": false
+      },
+      {
+        "text": "Az alsó ugróízület pronációt és szupinációt végez, a felső pedig flexiót és extenziót.",
+        "correct": true
+      }
+    ]
   }
 ]

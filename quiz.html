@@ -87,8 +87,10 @@ function nextQuestionSet() {
 
 function uniqueQuestions(questions) {
   const byPrompt = new Map();
+  const normalize = value => value.normalize('NFKC').replace(/\s+/g, ' ').trim().toLocaleLowerCase('hu');
   for (const question of questions) {
-    const key = question.question.normalize('NFKC').replace(/\s+/g, ' ').trim().toLocaleLowerCase('hu');
+    const answers = question.answers.map(answer => normalize(answer.text)).sort();
+    const key = JSON.stringify([normalize(question.question), answers]);
     byPrompt.delete(key);
     byPrompt.set(key, question);
   }
